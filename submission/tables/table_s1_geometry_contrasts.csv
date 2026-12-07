@@ -1,0 +1,6 @@
+contrast,left,right,roc_auc_difference,macro_f1_difference
+remove_rrc_given_center_crop,M9,M0,0.0275510204082,0.0569793081883
+full_image_given_rrc,M10,M0,0.0275510204082,0.0448544051767
+both_changes,M7,M0,0.0224489795918,0.0456808429308
+full_image_given_no_rrc,M7,M9,-0.00510204081633,-0.0112984652575
+remove_rrc_given_full_image,M7,M10,-0.00510204081633,0.00082643775407

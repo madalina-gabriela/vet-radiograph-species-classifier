@@ -58,7 +58,36 @@ List experiment codes: `python train_vet_classifier.py --list_experiments`
 | `export_table_dataset_demographics.py` | Demographics table from `dataset_statistics.json` |
 | `export_table_test_metrics.py` | Test metrics table from `metrics.json` |
 
-Checkpoints (`*.pt`) are **not** shipped with the repo; train locally or request weights from the authors per journal policy.
+Checkpoints (`*.pt`) are not in this repository. They stay available on request.
+
+## Submission package
+
+The anonymized outputs used for the submitted manuscript are under `submission/`. Radiographs are not in this repository and are not public.
+
+```bash
+python submission/cv_analysis.py check
+```
+
+That command recomputes Tables 5, 6, 8, 9, S1, and S2, plus the cross-validation Holm family, from the files already in `submission/`. It does not need the images.
+
+| Path | Contents |
+|------|----------|
+| `submission/configs/` | M0–M10 definitions and `best_lr_selection.json` |
+| `splits_vet_dataset_patient.json` | Fixed patient split, seed 42 |
+| `cv_primary_splits/folds_rep{0,1,2}.json` | Five animal folds × three repetitions, seeds 42, 43, 44 |
+| `submission/splits/fixed_split_bootstrap_order.csv` | Anonymized test-animal order used for the fixed-split bootstrap |
+| `submission/labels/corrected_labels.csv` | Folder label, corrected label, `corrected`, `excluded` |
+| `submission/predictions/fixed_split_m0_m10.csv` | M0–M10 image scores on the fixed split |
+| `submission/predictions/cv_m0_m2.csv` | M0–M2 out-of-fold scores, with repetition and fold |
+| `submission/metadata/s3_image_categories.csv` | Derived subset, region, and projection only |
+| `submission/tables/` | Result tables as CSV |
+| `ANALYSIS_PLAN_CV.md`, `cv_primary.py` | Confirmatory cross-validation |
+
+Labels are `0` dog and `1` cat. A predicted class is cat when `P(cat)` is at least 0.5. The two excluded animals are `Catei/pt_00d90065c2cd8f8f` and `Catei/pt_042c7306aecfaf12`. One training label (`Pisici/pt_fbfe5e92c1b110ea`, `im_e30fabbfd38d7163`) was corrected after training and is marked `evaluation_only`; the fold files were not rewritten.
+
+The cross-validation plan and its folds were frozen before training at commit `a292c422a4fe2e449699a985e49f8be6b1065232` (“Declare the three-repetition confirmatory cross-validation and freeze its animal-level folds before training”). `ANALYSIS_PLAN_CV.md` in this repository also contains Amendment 7, the evaluation-only correction recorded after that freeze. Fixed-split learning rates were chosen on validation macro-F1 from `{1e-4, 3e-4}`, seed 42. Cross-validation seeds are `42 + repetition`. Bootstrap: 5000 animal resamples, NumPy Generator seed 42, percentile interval 2.5–97.5. Holm is limited to M1−M0 and M2−M0 on animal accuracy and animal AUC.
+
+Analysis environment for these tables: Python 3.12.3, torch 2.11.0+cu130, torchvision 0.26.0+cu130, NumPy 2.4.3, scikit-learn 1.8.0, SciPy 1.17.1, pydicom 3.0.2, Pillow 12.1.1, OpenCV 5.0.0, Matplotlib 3.10.8. The cross-validation training itself ran on a Colab GPU. Rebuilding the anonymized files from a local archive is `python submission/cv_analysis.py prepare` with `--data_root`, `--comparison_dir`, `--cv_dir`, and `--study_dir`. That archive is not published.
 
 ## External validation
 
@@ -66,7 +95,7 @@ The published feasibility study **does not include external multi-center validat
 
 ## Ethics and data use
 
-Radiographs were collected under third-party hospital governance. Do not redistribute DICOM or derived caches publicly. This repository contains **code and anonymized split definitions only**.
+Radiographs were collected under third-party hospital governance. Do not redistribute DICOM or derived caches publicly. This repository contains code, anonymized split definitions, and anonymized prediction tables. It does not contain the radiographs.
 
 ## License
 

@@ -1,0 +1,32 @@
+{
+  "protocol": {
+    "img_size": 224,
+    "channels": 1,
+    "batch_size": 16,
+    "optimizer": "AdamW",
+    "weight_decay": 0.0005,
+    "loss": "cross_entropy",
+    "label_smoothing": 0.05,
+    "class_weight_rule": "w_c = N / (2 n_c) on the training images of the fixed split",
+    "max_epochs": 50,
+    "head_only_epochs": 5,
+    "early_stopping_patience": 10,
+    "early_stopping_metric": "validation macro-F1, strict improvement",
+    "learning_rate_candidates": [
+      0.0001,
+      0.0003
+    ],
+    "seed": 42,
+    "split_file": "splits_vet_dataset_patient.json"
+  },
+  "experiment": {
+    "code": "M5",
+    "title": "ResNet-18 no augmentation",
+    "description": "Augmentation ablation (train = deterministic resize/crop)",
+    "architecture": "resnet18",
+    "pretrained": true,
+    "augmentation": "none",
+    "offline_preprocess": "default",
+    "resize_mode": "center_crop"
+  }
+}

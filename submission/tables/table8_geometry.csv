@@ -1,0 +1,5 @@
+model,evaluation_geometry,training_crop,roc_auc,macro_f1
+M0,center_crop,rrc,0.925,0.864329268293
+M9,center_crop,no_rrc,0.952551020408,0.921308576481
+M10,full_image,rrc,0.952551020408,0.909183673469
+M7,full_image,no_rrc,0.947448979592,0.910010111223
