@@ -10,7 +10,8 @@ from dataset_utils import compute_dataset_statistics
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Count patients and DICOM images per class.")
-    parser.add_argument("--data_root", type=str, default="/home/miorga/Doctorat/vet_dataset")
+    # Count the local archive. I do not point this at my own folder.
+    parser.add_argument("--data_root", type=str, default="vet_dataset")
     parser.add_argument("--cats_dir", type=str, default="Pisici")
     parser.add_argument("--dogs_dir", type=str, default="Catei")
     parser.add_argument(

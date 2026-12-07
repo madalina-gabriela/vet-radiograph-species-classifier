@@ -266,11 +266,11 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument(
         "--input_json",
-        default="/home/miorga/Doctorat/test1/dataset_characteristics/dataset_characteristics.json",
+        default="outputs/dataset_characteristics/dataset_characteristics.json",
     )
     parser.add_argument(
         "--output_dir",
-        default="/home/miorga/Doctorat/test1/dataset_characteristics",
+        default="outputs/dataset_characteristics",
     )
     args = parser.parse_args()
     out_dir = Path(args.output_dir)

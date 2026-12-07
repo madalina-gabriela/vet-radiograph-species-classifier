@@ -405,15 +405,12 @@ def parse_args() -> argparse.Namespace:
         choices=("default", "affine_only", "with_rrc"),
         help=argparse.SUPPRESS,
     )
-    p.add_argument("--data_root", type=str, default="/home/miorga/Doctorat/vet_dataset")
+    # I keep these relative. The DICOM archive stays on the machine that runs the script.
+    p.add_argument("--data_root", type=str, default="vet_dataset")
     p.add_argument("--cats_dir", type=str, default="Pisici")
     p.add_argument("--dogs_dir", type=str, default="Catei")
-    p.add_argument(
-        "--output_dir",
-        type=str,
-        default="/home/miorga/Doctorat/test_comparison/resnet18/lr_1e-4_seed_42",
-    )
-    p.add_argument("--cache_dir", type=str, default="/home/miorga/Doctorat/vet1_catdog/cache_dicom_uint8_vet_dataset_v2")
+    p.add_argument("--output_dir", type=str, default="outputs/M0")
+    p.add_argument("--cache_dir", type=str, default="cache_dicom_uint8")
     p.add_argument(
         "--splits_file",
         type=str,

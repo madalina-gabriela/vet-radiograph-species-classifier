@@ -45,7 +45,7 @@ python train_vet_classifier.py \
 
 List experiment codes: `python train_vet_classifier.py --list_experiments`
 
-Legacy ResNet-only script: `train_catdog.py`. DenseNet baseline: `train_densenet121.py`.
+`train_catdog.py` is the shared training step. The comparison entry point is `train_vet_classifier.py`.
 
 ## Analysis utilities
 

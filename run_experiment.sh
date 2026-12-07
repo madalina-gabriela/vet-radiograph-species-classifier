@@ -1,18 +1,20 @@
 #!/usr/bin/env bash
-# Run ONE experiment (M0–M10): both LRs, then select best on validation macro-F1.
+# One experiment (M0–M10): both learning rates, then the validation macro-F1 selection.
 #
 # Usage:
-#   ./run_experiment.sh M0              # seed 42
-#   ./run_experiment.sh M1 123          # seed 123
+#   ./run_experiment.sh M0
+#   DATA_ROOT=/path/to/dicom ./run_experiment.sh M1 42
 #
 set -euo pipefail
-ROOT="/home/miorga/Doctorat"
-cd "$ROOT/vet1_catdog"
-PY="$ROOT/venv/bin/python"
+ROOT="$(cd "$(dirname "$0")" && pwd)"
+cd "$ROOT"
+PY="${PYTHON:-python3}"
+DATA_ROOT="${DATA_ROOT:-$ROOT/vet_dataset}"
+CACHE_DIR="${CACHE_DIR:-$ROOT/cache_dicom_uint8}"
 
 EXP="${1:?Usage: run_experiment.sh M0 [seed]}"
 SEED="${2:-42}"
-OUT="$ROOT/test_comparison/$EXP"
+OUT="${COMPARISON_DIR:-$ROOT/test_comparison}/$EXP"
 
 if [[ "$EXP" == "M6" ]]; then
   if ! "$PY" -c "import cv2" 2>/dev/null; then
@@ -33,6 +35,8 @@ for LR in 1e-4 3e-4; do
     --experiment "$EXP" \
     --lr "$LR" \
     --seed "$SEED" \
+    --data_root "$DATA_ROOT" \
+    --cache_dir "$CACHE_DIR" \
     --output_dir "$RUN"
 done
 
@@ -48,4 +52,4 @@ fi
 
 echo ""
 echo "Done. Primary metrics: $OUT/best/metrics.json"
-echo "When you finish more experiments, plot all: $PY plot_comparison_models.py"
+echo "When you finish more experiments, plot all: $PY plot_comparison_models.py --comparison_dir ${COMPARISON_DIR:-$ROOT/test_comparison}"

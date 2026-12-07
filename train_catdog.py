@@ -291,11 +291,12 @@ def build_classifier_head(in_features: int, num_classes: int, dropout: float) ->
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--data_root", type=str, default="/home/miorga/Doctorat/vet_dataset")
+    # Shared training step for train_vet_classifier.py. Same rule: no home-directory default.
+    parser.add_argument("--data_root", type=str, default="vet_dataset")
     parser.add_argument("--cats_dir", type=str, default="Pisici")
     parser.add_argument("--dogs_dir", type=str, default="Catei")
-    parser.add_argument("--output_dir", type=str, default="/home/miorga/Doctorat/Results")
-    parser.add_argument("--cache_dir", type=str, default="/home/miorga/Doctorat/vet1_catdog/cache_dicom_uint8_vet_dataset_v2")
+    parser.add_argument("--output_dir", type=str, default="outputs/train_catdog")
+    parser.add_argument("--cache_dir", type=str, default="cache_dicom_uint8")
     parser.add_argument(
         "--splits_file",
         type=str,

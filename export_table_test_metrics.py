@@ -189,8 +189,8 @@ def write_markdown(out: Path, per_class: List[Tuple[str, str, str, str, str]], s
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--metrics", default="/home/miorga/Doctorat/test1/metrics_1.json")
-    parser.add_argument("--output_dir", default="/home/miorga/Doctorat/test1")
+    parser.add_argument("--metrics", default="outputs/M0/metrics.json")
+    parser.add_argument("--output_dir", default="outputs/tables")
     args = parser.parse_args()
     data = load_metrics(Path(args.metrics))
     per_class = build_per_class_rows(data["metrics"])

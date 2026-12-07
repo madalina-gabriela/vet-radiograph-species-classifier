@@ -34,11 +34,11 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument(
         "--metrics",
-        default="/home/miorga/Doctorat/test1/metrics_1.json",
+        default="outputs/M0/metrics.json",
     )
     parser.add_argument(
         "--output",
-        default="/home/miorga/Doctorat/test1/figure3_training_validation_accuracy.png",
+        default="outputs/M0/figure_validation_accuracy.png",
     )
     parser.add_argument(
         "--epochs",

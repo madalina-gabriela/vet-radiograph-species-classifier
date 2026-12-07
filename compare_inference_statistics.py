@@ -391,7 +391,7 @@ def load_experiment(root: Path, code: str) -> Dict[str, Any]:
 
 def main() -> None:
     p = argparse.ArgumentParser(description="Bootstrap CIs and paired tests from saved predictions")
-    p.add_argument("--comparison_dir", type=str, default="/home/miorga/Doctorat/test_comparison")
+    p.add_argument("--comparison_dir", type=str, default="test_comparison")
     p.add_argument("--n_bootstrap", type=int, default=5000)
     p.add_argument("--seed", type=int, default=42)
     p.add_argument("--baseline", type=str, default="M0")

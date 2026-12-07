@@ -228,20 +228,21 @@ def infer_resize_mode(ckpt_meta: Dict[str, Any], metrics_path: Optional[Path]) -
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Grad-CAM explainability for cat/dog radiographs.")
+    # Checkpoint and predictions stay with the local run. I do not hard-code a home path.
     parser.add_argument(
         "--checkpoint",
         type=str,
-        default="/home/miorga/Doctorat/vet1_catdog/results_vet_dataset/best_model.pt",
+        default="outputs/M0/best_model.pt",
     )
     parser.add_argument(
         "--predictions_csv",
         type=str,
-        default="/home/miorga/Doctorat/test1/predictions_detailed.csv",
+        default="outputs/M0/predictions_detailed.csv",
     )
     parser.add_argument(
         "--output_dir",
         type=str,
-        default="/home/miorga/Doctorat/test1/gradcam",
+        default="outputs/gradcam",
     )
     parser.add_argument(
         "--metrics_json",

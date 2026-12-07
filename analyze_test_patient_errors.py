@@ -22,8 +22,8 @@ def load_patient_preds(comparison_dir: Path, code: str) -> dict:
 
 def main() -> None:
     p = argparse.ArgumentParser()
-    p.add_argument("--comparison_dir", type=str, default="/home/miorga/Doctorat/test_comparison")
-    p.add_argument("--data_root", type=str, default="/home/miorga/Doctorat/vet_dataset")
+    p.add_argument("--comparison_dir", type=str, default="test_comparison")
+    p.add_argument("--data_root", type=str, default="vet_dataset")
     p.add_argument("--output", type=str, default="")
     args = p.parse_args()
 

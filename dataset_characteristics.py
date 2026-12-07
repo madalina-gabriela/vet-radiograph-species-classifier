@@ -485,14 +485,11 @@ def write_markdown(path: Path, data: Dict[str, Any]) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Build dataset characteristics table from DICOM metadata.")
-    parser.add_argument("--data_root", type=str, default="/home/miorga/Doctorat/vet_dataset")
+    # Header table from the local archive, written next to the run, not into a private path.
+    parser.add_argument("--data_root", type=str, default="vet_dataset")
     parser.add_argument("--cats_dir", type=str, default="Pisici")
     parser.add_argument("--dogs_dir", type=str, default="Catei")
-    parser.add_argument(
-        "--output_dir",
-        type=str,
-        default="/home/miorga/Doctorat/test1/dataset_characteristics",
-    )
+    parser.add_argument("--output_dir", type=str, default="outputs/dataset_characteristics")
     args = parser.parse_args()
 
     out_dir = Path(args.output_dir)

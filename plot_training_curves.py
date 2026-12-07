@@ -268,8 +268,8 @@ def plot_multiseed(multiseed_dir: Path, out_dir: Path) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--metrics", default="/home/miorga/Doctorat/test1/metrics_1.json")
-    parser.add_argument("--output_dir", default="/home/miorga/Doctorat/test1")
+    parser.add_argument("--metrics", default="outputs/M0/metrics.json")
+    parser.add_argument("--output_dir", default="outputs/M0")
     parser.add_argument(
         "--multiseed_dir",
         default="",
