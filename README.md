@@ -24,14 +24,12 @@ Install CPU or CUDA builds of PyTorch from [pytorch.org](https://pytorch.org) if
 
 OpenCV (`opencv-python-headless`) is required for experiment **M6** (offline CLAHE).
 
-Optional (manuscript tables only): `pip install python-docx`
-
 ## Splits
 
 `splits_vet_dataset_patient.json` is a **fixed patient-level split** (seed 42) for reproducibility.
 
 - Paths in the JSON are **anonymized** (`pt_*` / `im_*` SHA-256 codes), not raw patient numbers or DICOM instance UIDs.
-- At runtime, paths are mapped to files under `--data_root` via `dataset_utils.build_path_lookup()` (your on-disk folder names stay unchanged).
+- At runtime, paths are mapped to files under `--data_root` via `dataset_utils.build_path_lookup()`.
 
 If the split file does not match your local tree, training scripts can regenerate splits (same logic) when you pass a writable `--splits_file` (saved anonymized by default).
 
@@ -69,10 +67,6 @@ The published feasibility study **does not include external multi-center validat
 ## Ethics and data use
 
 Radiographs were collected under third-party hospital governance. Do not redistribute DICOM or derived caches publicly. This repository contains **code and anonymized split definitions only**.
-
-## Citation
-
-If you use this code, cite the associated BioMedInformatics manuscript (species classification feasibility study, patient-level validation).
 
 ## License
 
