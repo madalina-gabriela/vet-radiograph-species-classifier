@@ -108,9 +108,9 @@ Persistent errors are animals whose animal-level decision is wrong in every repe
 
 ## Amendment 7 — 2026-12-06 (evaluation-only correction, after training)
 
-Methods: one animal's label was corrected after training; applied at evaluation only.
+Methods: one animal's label was corrected after training; applied at evaluation only. In the published tables the frozen training label remains primary; the dog evaluation label is a sensitivity analysis.
 
-The animal is `Pisici/pt_fbfe5e92c1b110ea`, with one dorsoventral thorax image (`im_e30fabbfd38d7163`). Adjudication case A10 called this animal a cat, with empty notes. That cat label is the training label (`y_adjudicated` = 1). The evaluation label for this one animal is dog (`y_evaluation` = 0). The archive folder stays `Pisici` and `y_folder` stays cat (1). Frozen fold files are not rewritten. Predictions CSVs are not rewritten. There is no retraining. The training cohort remains 105 dogs and 80 cats. Scored at evaluation, the cohort is 106 dogs and 79 cats.
+The animal is `Pisici/pt_fbfe5e92c1b110ea`, with one dorsoventral thorax image (`im_e30fabbfd38d7163`). Adjudication case A10 called this animal a cat, with empty notes. That cat label is the training label (`y_adjudicated` = 1). The evaluation label for this one animal is dog (`y_evaluation` = 0). The archive folder stays `Pisici` and `y_folder` stays cat (1). Frozen fold files are not rewritten. Predictions CSVs are not rewritten. There is no retraining. The training cohort remains 105 dogs and 80 cats. Under the sensitivity evaluation label, the scored cohort is 106 dogs and 79 cats.
 
 The correction rests on the station field, which records the species as dog, and on the breed field in the same header, which records a dog breed. The raw header value is not copied here. The models afterwards flagged the animal: the animal score was a dog call in every repetition and every configuration.
 

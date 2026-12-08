@@ -16,6 +16,10 @@ M1−M0 and M2−M0 on animal accuracy and animal AUC. Cross-validation draws so
 animals by the anonymized id. The fixed-split draws use the order in
 splits/fixed_split_bootstrap_order.csv, which is the archive-key order stored
 only as anonymized ids, so the published intervals can be recomputed.
+
+Primary CV tables use the frozen training labels (the twelve folder corrections;
+Pisici/pt_fbfe5e92c1b110ea stays cat). Amendment 7 (that animal scored as dog)
+is a sensitivity analysis written beside the primary tables.
 """
 
 from __future__ import annotations
@@ -224,9 +228,6 @@ def prepare(args: argparse.Namespace) -> None:
         else:
             corrected = folder_label
             note = ""
-        if patient_id == EVAL_ANIMAL:
-            corrected = 0
-            note = "evaluation_only"
         for image_path in record.image_paths:
             rel = image_path.resolve().relative_to(data_root).as_posix()
             full_id = anonymize_split_path(rel)
@@ -247,7 +248,7 @@ def prepare(args: argparse.Namespace) -> None:
                     "subset": subset_of[full_id],
                     "folder_label": folder_label,
                     "corrected_label": corrected,
-                    "corrected": int(note in {"adjudicated", "evaluation_only"}),
+                    "corrected": int(note == "adjudicated"),
                     "excluded": int(is_excluded),
                     "label_note": note,
                 }
@@ -265,6 +266,23 @@ def prepare(args: argparse.Namespace) -> None:
         raise SystemExit(f"expected 592 images, found {len(label_rows)}")
     write_csv(SUB / "labels" / "corrected_labels.csv", label_rows)
     write_csv(SUB / "metadata" / "s3_image_categories.csv", meta_rows)
+    write_csv(
+        SUB / "labels" / "evaluation_label_override.csv",
+        [
+            {
+                "patient_id": EVAL_ANIMAL,
+                "image_id": EVAL_IMAGE,
+                "y_folder": 1,
+                "y_adjudicated_at_training": 1,
+                "y_evaluation": 0,
+                "reason": (
+                    "Amendment 7 sensitivity: station species and breed field record dog. "
+                    "Primary tables keep the frozen training label (cat). Applied at evaluation "
+                    "only; fold files and prediction CSVs are not rewritten; no retraining."
+                ),
+            }
+        ],
+    )
 
     order_rows = []
     patient_of_key = {}
@@ -307,8 +325,6 @@ def prepare(args: argparse.Namespace) -> None:
                 patient_id = row["animal_id"]
                 image_id = row["image_id"].rsplit("/", 1)[1]
                 corrected = int(row["y_adjudicated"])
-                if patient_id == EVAL_ANIMAL and image_id == EVAL_IMAGE:
-                    corrected = 0
                 cv_rows.append(
                     {
                         "model": code,
@@ -619,43 +635,17 @@ def _fmt(rows: list[dict]) -> list[dict]:
     return out
 
 
-def cv_and_region() -> None:
-    rows = read_csv(SUB / "predictions" / "cv_m0_m2.csv")
-    meta = {(row["patient_id"], row["image_id"]): row for row in read_csv(SUB / "metadata" / "s3_image_categories.csv")}
-    animals = sorted({row["patient_id"] for row in rows if row["model"] == "M0" and int(row["repetition"]) == 0})
-    index = {animal: i for i, animal in enumerate(animals)}
-    y = np.empty(len(animals), dtype=int)
-    for row in rows:
-        if row["model"] == "M0" and int(row["repetition"]) == 0:
-            y[index[row["patient_id"]]] = int(row["corrected_label"])
-    draws = animal_draws(animals)
+def _score_cv(
+    animals: list[str],
+    y: np.ndarray,
+    scores: dict[str, dict[int, np.ndarray]],
+    image_pred: dict[str, dict[int, np.ndarray]],
+    image_y: dict[int, np.ndarray],
+    image_owner: dict[int, np.ndarray],
+    image_region: dict[int, np.ndarray],
+    draws: np.ndarray,
+) -> tuple[list[dict], list[dict], list[dict]]:
     single = (y[draws].sum(axis=1) == 0) | (y[draws].sum(axis=1) == len(animals))
-    scores = {code: {} for code in CV_CONFIGS}
-    image_pred = {code: {} for code in CV_CONFIGS}
-    image_y = {}
-    image_owner = {}
-    image_region = {}
-    for rep in REPS:
-        order = [row for row in rows if row["model"] == "M0" and int(row["repetition"]) == rep]
-        image_y[rep] = np.asarray([int(row["corrected_label"]) for row in order], dtype=int)
-        image_owner[rep] = np.asarray([index[row["patient_id"]] for row in order], dtype=int)
-        image_region[rep] = np.asarray(
-            [meta[(row["patient_id"], row["image_id"])]["region"] for row in order]
-        )
-        ids = [(row["patient_id"], row["image_id"]) for row in order]
-        for code in CV_CONFIGS:
-            by_id = {
-                (row["patient_id"], row["image_id"]): float(row["p_cat"])
-                for row in rows
-                if row["model"] == code and int(row["repetition"]) == rep
-            }
-            p_cat = np.asarray([by_id[key] for key in ids])
-            image_pred.setdefault(code, {})[rep] = (p_cat >= 0.5).astype(int)
-            sums: dict[int, list[float]] = {i: [] for i in range(len(animals))}
-            for key, value in zip(ids, p_cat):
-                sums[index[key[0]]].append(float(value))
-            scores[code][rep] = np.asarray([float(np.mean(sums[i])) for i in range(len(animals))])
-
     boot_acc = {}
     boot_auc = {}
     means = []
@@ -718,17 +708,13 @@ def cv_and_region() -> None:
             row["inside_pm_0.05"] = int(row["ci_low"] >= -ACC_MARGIN and row["ci_high"] <= ACC_MARGIN)
         else:
             row["inside_pm_0.05"] = ""
-    write_csv(SUB / "tables" / "cv_primary_means.csv", _fmt(means))
-    write_csv(SUB / "tables" / "cv_holm.csv", _fmt(comparisons))
 
     regions = ("limbs", "thoracic_trunk", "caudal_trunk", "skull", "unspecified")
     region_rows = []
     for region in regions:
-        dog = cat = 0
-        for rep in (0,):
-            mask = image_region[rep] == region
-            dog = int(np.sum(image_y[rep][mask] == 0))
-            cat = int(np.sum(image_y[rep][mask] == 1))
+        mask0 = image_region[0] == region
+        dog = int(np.sum(image_y[0][mask0] == 0))
+        cat = int(np.sum(image_y[0][mask0] == 1))
         for code in CV_CONFIGS:
             correct = []
             total = []
@@ -740,7 +726,11 @@ def cv_and_region() -> None:
             denominator = np.zeros(len(animals))
             for rep in REPS:
                 mask = image_region[rep] == region
-                numerator += np.bincount(image_owner[rep][mask], weights=(image_pred[code][rep][mask] == image_y[rep][mask]), minlength=len(animals))
+                numerator += np.bincount(
+                    image_owner[rep][mask],
+                    weights=(image_pred[code][rep][mask] == image_y[rep][mask]),
+                    minlength=len(animals),
+                )
                 denominator += np.bincount(image_owner[rep][mask], minlength=len(animals))
             point = float(sum(correct) / sum(total))
             boot = np.empty(N_BOOT)
@@ -764,7 +754,80 @@ def cv_and_region() -> None:
                     "ci_high": high,
                 }
             )
+    return means, comparisons, region_rows
+
+
+def cv_and_region() -> None:
+    rows = read_csv(SUB / "predictions" / "cv_m0_m2.csv")
+    meta = {(row["patient_id"], row["image_id"]): row for row in read_csv(SUB / "metadata" / "s3_image_categories.csv")}
+    animals = sorted({row["patient_id"] for row in rows if row["model"] == "M0" and int(row["repetition"]) == 0})
+    index = {animal: i for i, animal in enumerate(animals)}
+    y_frozen = np.empty(len(animals), dtype=int)
+    for row in rows:
+        if row["model"] == "M0" and int(row["repetition"]) == 0:
+            y_frozen[index[row["patient_id"]]] = int(row["corrected_label"])
+    if EVAL_ANIMAL not in index:
+        raise SystemExit(f"missing {EVAL_ANIMAL} in CV predictions")
+    if int(y_frozen[index[EVAL_ANIMAL]]) != 1:
+        raise SystemExit(
+            f"primary label for {EVAL_ANIMAL} must be cat (1); found {y_frozen[index[EVAL_ANIMAL]]}"
+        )
+    draws = animal_draws(animals)
+    scores = {code: {} for code in CV_CONFIGS}
+    image_pred = {code: {} for code in CV_CONFIGS}
+    image_y_frozen: dict[int, np.ndarray] = {}
+    image_owner: dict[int, np.ndarray] = {}
+    image_region: dict[int, np.ndarray] = {}
+    for rep in REPS:
+        order = [row for row in rows if row["model"] == "M0" and int(row["repetition"]) == rep]
+        image_y_frozen[rep] = np.asarray([int(row["corrected_label"]) for row in order], dtype=int)
+        image_owner[rep] = np.asarray([index[row["patient_id"]] for row in order], dtype=int)
+        image_region[rep] = np.asarray(
+            [meta[(row["patient_id"], row["image_id"])]["region"] for row in order]
+        )
+        ids = [(row["patient_id"], row["image_id"]) for row in order]
+        for code in CV_CONFIGS:
+            by_id = {
+                (row["patient_id"], row["image_id"]): float(row["p_cat"])
+                for row in rows
+                if row["model"] == code and int(row["repetition"]) == rep
+            }
+            p_cat = np.asarray([by_id[key] for key in ids])
+            image_pred.setdefault(code, {})[rep] = (p_cat >= 0.5).astype(int)
+            sums: dict[int, list[float]] = {i: [] for i in range(len(animals))}
+            for key, value in zip(ids, p_cat):
+                sums[index[key[0]]].append(float(value))
+            scores[code][rep] = np.asarray([float(np.mean(sums[i])) for i in range(len(animals))])
+
+    means, comparisons, region_rows = _score_cv(
+        animals, y_frozen, scores, image_pred, image_y_frozen, image_owner, image_region, draws
+    )
+    write_csv(SUB / "tables" / "cv_primary_means.csv", _fmt(means))
+    write_csv(SUB / "tables" / "cv_holm.csv", _fmt(comparisons))
     write_csv(SUB / "tables" / "table_s2_region_species.csv", _fmt(region_rows))
+
+    y_eval = y_frozen.copy()
+    y_eval[index[EVAL_ANIMAL]] = 0
+    image_y_eval = {
+        rep: np.where(
+            np.asarray([row["patient_id"] == EVAL_ANIMAL and row["image_id"] == EVAL_IMAGE for row in order]),
+            0,
+            image_y_frozen[rep],
+        )
+        for rep, order in (
+            (
+                rep,
+                [row for row in rows if row["model"] == "M0" and int(row["repetition"]) == rep],
+            )
+            for rep in REPS
+        )
+    }
+    means_s, comparisons_s, region_s = _score_cv(
+        animals, y_eval, scores, image_pred, image_y_eval, image_owner, image_region, draws
+    )
+    write_csv(SUB / "tables" / "cv_primary_means_eval_dog.csv", _fmt(means_s))
+    write_csv(SUB / "tables" / "cv_holm_eval_dog.csv", _fmt(comparisons_s))
+    write_csv(SUB / "tables" / "table_s2_region_species_eval_dog.csv", _fmt(region_s))
 
 
 def selected_runs_table() -> None:
@@ -795,21 +858,75 @@ def check() -> None:
         raise SystemExit(f"M0 accuracy interval drifted: {m0['accuracy_ci_low']}")
     if abs(float(m0["accuracy_ci_high"]) - 0.939403066813) > 1e-9:
         raise SystemExit(f"M0 accuracy interval drifted: {m0['accuracy_ci_high']}")
+
+    means = {row["model"]: row for row in read_csv(SUB / "tables" / "cv_primary_means.csv")}
+    expected_means = {
+        "M0": (0.9441441441441443, 0.9807936507936509),
+        "M1": (0.9621621621621621, 0.9840079365079365),
+        "M2": (0.954954954954955, 0.9867460317460317),
+    }
+    for code, (acc, auc) in expected_means.items():
+        if abs(float(means[code]["animal_accuracy"]) - acc) > 1e-9:
+            raise SystemExit(f"{code} animal accuracy drifted: {means[code]['animal_accuracy']}")
+        if abs(float(means[code]["animal_auc"]) - auc) > 1e-9:
+            raise SystemExit(f"{code} animal AUC drifted: {means[code]['animal_auc']}")
+
     holm = read_csv(SUB / "tables" / "cv_holm.csv")
     expected = {
         ("M1-M0", "animal_accuracy"): 0.0432,
-        ("M2-M0", "animal_accuracy"): 0.3196,
-        ("M1-M0", "animal_auc"): 0.3128,
-        ("M2-M0", "animal_auc"): 0.192,
+        ("M2-M0", "animal_accuracy"): 0.3904,
+        ("M1-M0", "animal_auc"): 0.3904,
+        ("M2-M0", "animal_auc"): 0.0756,
     }
     for row in holm:
         target = expected[(row["contrast"], row["metric"])]
         if abs(float(row["p_holm"]) - target) > 1e-9:
             raise SystemExit(f"Holm drift {row['contrast']} {row['metric']}: {row['p_holm']} != {target}")
+
+    means_s = {row["model"]: row for row in read_csv(SUB / "tables" / "cv_primary_means_eval_dog.csv")}
+    expected_means_s = {
+        "M0": (0.9495495495495496, 0.9905660377358491),
+        "M1": (0.9675675675675676, 0.9939495263115994),
+        "M2": (0.9603603603603603, 0.9943873895390495),
+    }
+    for code, (acc, auc) in expected_means_s.items():
+        if abs(float(means_s[code]["animal_accuracy"]) - acc) > 1e-9:
+            raise SystemExit(f"sensitivity {code} animal accuracy drifted: {means_s[code]['animal_accuracy']}")
+        if abs(float(means_s[code]["animal_auc"]) - auc) > 1e-9:
+            raise SystemExit(f"sensitivity {code} animal AUC drifted: {means_s[code]['animal_auc']}")
+    holm_s = read_csv(SUB / "tables" / "cv_holm_eval_dog.csv")
+    expected_s = {
+        ("M1-M0", "animal_accuracy"): 0.0432,
+        ("M2-M0", "animal_accuracy"): 0.3196,
+        ("M1-M0", "animal_auc"): 0.3128,
+        ("M2-M0", "animal_auc"): 0.192,
+    }
+    for row in holm_s:
+        target = expected_s[(row["contrast"], row["metric"])]
+        if abs(float(row["p_holm"]) - target) > 1e-9:
+            raise SystemExit(
+                f"sensitivity Holm drift {row['contrast']} {row['metric']}: {row['p_holm']} != {target}"
+            )
+
     labels = read_csv(SUB / "labels" / "corrected_labels.csv")
     excluded = {row["patient_id"] for row in labels if row["excluded"] == "1"}
     if excluded != {"Catei/pt_00d90065c2cd8f8f", "Catei/pt_042c7306aecfaf12"}:
         raise SystemExit(f"excluded ids drifted: {excluded}")
+    eval_rows = [
+        row
+        for row in labels
+        if row["patient_id"] == EVAL_ANIMAL and row["image_id"] == EVAL_IMAGE
+    ]
+    if len(eval_rows) != 1 or eval_rows[0]["corrected_label"] != "1":
+        raise SystemExit(f"frozen label for {EVAL_ANIMAL} must be cat (1)")
+    override = read_csv(SUB / "labels" / "evaluation_label_override.csv")
+    if (
+        len(override) != 1
+        or override[0]["patient_id"] != EVAL_ANIMAL
+        or override[0]["y_evaluation"] != "0"
+        or override[0]["y_adjudicated_at_training"] != "1"
+    ):
+        raise SystemExit("evaluation_label_override.csv drifted")
     print("check passed")
 
 

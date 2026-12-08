@@ -1,0 +1,2 @@
+patient_id,image_id,y_folder,y_adjudicated_at_training,y_evaluation,reason
+Pisici/pt_fbfe5e92c1b110ea,im_e30fabbfd38d7163,1,1,0,Amendment 7 sensitivity: station species and breed field record dog. Primary tables keep the frozen training label (cat). Applied at evaluation only; fold files and prediction CSVs are not rewritten; no retraining.
