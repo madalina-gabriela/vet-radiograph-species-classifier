@@ -67,6 +67,9 @@ def percentile_interval(values: np.ndarray) -> tuple[float, float]:
 
 
 def two_sided_tail_p(replicates: np.ndarray) -> float:
+    # Paired replicates that are exactly zero can be stored as +/-1e-17. Without
+    # rounding, such ties are counted on one side only and p is slightly too small.
+    replicates = np.round(replicates, 12)
     n = int(replicates.size)
     n_le = int(np.sum(replicates <= 0.0))
     n_ge = int(np.sum(replicates >= 0.0))
@@ -873,10 +876,10 @@ def check() -> None:
 
     holm = read_csv(SUB / "tables" / "cv_holm.csv")
     expected = {
-        ("M1-M0", "animal_accuracy"): 0.0432,
-        ("M2-M0", "animal_accuracy"): 0.3904,
-        ("M1-M0", "animal_auc"): 0.3904,
-        ("M2-M0", "animal_auc"): 0.0756,
+        ("M1-M0", "animal_accuracy"): 0.0464,
+        ("M2-M0", "animal_accuracy"): 0.3912,
+        ("M1-M0", "animal_auc"): 0.3912,
+        ("M2-M0", "animal_auc"): 0.078,
     }
     for row in holm:
         target = expected[(row["contrast"], row["metric"])]
@@ -896,10 +899,10 @@ def check() -> None:
             raise SystemExit(f"sensitivity {code} animal AUC drifted: {means_s[code]['animal_auc']}")
     holm_s = read_csv(SUB / "tables" / "cv_holm_eval_dog.csv")
     expected_s = {
-        ("M1-M0", "animal_accuracy"): 0.0432,
-        ("M2-M0", "animal_accuracy"): 0.3196,
-        ("M1-M0", "animal_auc"): 0.3128,
-        ("M2-M0", "animal_auc"): 0.192,
+        ("M1-M0", "animal_accuracy"): 0.0464,
+        ("M2-M0", "animal_accuracy"): 0.3264,
+        ("M1-M0", "animal_auc"): 0.3152,
+        ("M2-M0", "animal_auc"): 0.1956,
     }
     for row in holm_s:
         target = expected_s[(row["contrast"], row["metric"])]
