@@ -1,0 +1,11 @@
+scoring,model,animal_accuracy,animal_auc,image_accuracy,image_macro_f1,diff_accuracy,ci_low,ci_high,p_raw,p_holm
+planned label,M0,0.9441,0.9808,0.9148,0.9086,,,,,
+planned label,M3,0.9423,0.9746,0.9171,0.9115,-0.0018,-0.0198,0.0144,0.9352,1.0000
+planned label,M4,0.8505,0.9103,0.7978,0.7872,-0.0937,-0.1315,-0.0595,0.0000,0.0000
+planned label,M5,0.9586,0.9807,0.9313,0.9261,0.0144,0.0000,0.0288,0.0668,0.2004
+planned label,M7,0.9441,0.9772,0.9154,0.9105,0.0000,-0.0180,0.0162,1.0000,1.0000
+disputed animal scored as dog,M0,0.9495,0.9906,0.9165,0.9103,,,,,
+disputed animal scored as dog,M3,0.9477,0.9854,0.9188,0.9133,-0.0018,-0.0198,0.0144,0.9352,1.0000
+disputed animal scored as dog,M4,0.8559,0.9208,0.7995,0.7888,-0.0937,-0.1315,-0.0595,0.0000,0.0000
+disputed animal scored as dog,M5,0.9640,0.9912,0.9330,0.9279,0.0144,0.0000,0.0288,0.0668,0.2004
+disputed animal scored as dog,M7,0.9495,0.9875,0.9171,0.9122,0.0000,-0.0180,0.0162,1.0000,1.0000

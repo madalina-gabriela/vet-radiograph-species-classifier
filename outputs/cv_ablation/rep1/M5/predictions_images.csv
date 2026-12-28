@@ -1,0 +1,588 @@
+image_id,animal_id,rep,fold,config,y_adjudicated,y_folder,p_cat,region
+Catei/pt_012a74d2d4ada535/im_378f66ee98e2c1da,Catei/pt_012a74d2d4ada535,1,0,M5,0,0,0.01145689,Torace Ventrodorsal
+Catei/pt_012a74d2d4ada535/im_5a847d7ab4d4794f,Catei/pt_012a74d2d4ada535,1,0,M5,0,0,0.00890087,Torace Lateral
+Catei/pt_062c980842250383/im_09f8ad9354592844,Catei/pt_062c980842250383,1,0,M5,0,0,0.01523803,Lombara Ventrodorsal
+Catei/pt_062c980842250383/im_16a8f6e1bf3f3909,Catei/pt_062c980842250383,1,0,M5,0,0,0.04719228,Lombara Ventrodorsal
+Catei/pt_062c980842250383/im_38c2ba35c5729b3d,Catei/pt_062c980842250383,1,0,M5,0,0,0.03939207,Lombara Ventrodorsal
+Catei/pt_062c980842250383/im_61d99b1d6ac8b86d,Catei/pt_062c980842250383,1,0,M5,0,0,0.01088014,Sold Lateral
+Catei/pt_062c980842250383/im_7e045e5e71831e3e,Catei/pt_062c980842250383,1,0,M5,0,0,0.00919230,Lombara Ventrodorsal
+Catei/pt_062c980842250383/im_9ad3a0c5e94f1692,Catei/pt_062c980842250383,1,0,M5,0,0,0.02887435,Abdomen Dorsoventral Gestational
+Catei/pt_062c980842250383/im_cfbd1f896a8fb720,Catei/pt_062c980842250383,1,0,M5,0,0,0.01985646,Toracica Lateral
+Catei/pt_062c980842250383/im_fa1f886cd71146a2,Catei/pt_062c980842250383,1,0,M5,0,0,0.01466115,Sold Lateral
+Catei/pt_09301d306e18c7cf/im_136a74b4e9d770e8,Catei/pt_09301d306e18c7cf,1,0,M5,0,0,0.01820377,Sold Ventrodorsal
+Catei/pt_09301d306e18c7cf/im_ce25d3ffa0120996,Catei/pt_09301d306e18c7cf,1,0,M5,0,0,0.03224762,Sold Lateral
+Catei/pt_0f60938855b0d02f/im_9343a9755cabea17,Catei/pt_0f60938855b0d02f,1,0,M5,0,0,0.18798780,Humero mediolateral
+Catei/pt_2b201f5ba69701e6/im_246558d4e9d79591,Catei/pt_2b201f5ba69701e6,1,0,M5,0,0,0.00862466,Lombara Ventrodorsal
+Catei/pt_2b201f5ba69701e6/im_2a187318cb6a39c9,Catei/pt_2b201f5ba69701e6,1,0,M5,0,0,0.00814942,Toracica Lateral
+Catei/pt_2b201f5ba69701e6/im_2ec3451b5315587c,Catei/pt_2b201f5ba69701e6,1,0,M5,0,0,0.00863088,Lombara Lateral
+Catei/pt_2b201f5ba69701e6/im_789f5a898409cb04,Catei/pt_2b201f5ba69701e6,1,0,M5,0,0,0.01479422,Toracica Lateral
+Catei/pt_2b201f5ba69701e6/im_8541a1bb45ad9d10,Catei/pt_2b201f5ba69701e6,1,0,M5,0,0,0.04926565,Femur mediolateral
+Catei/pt_2b201f5ba69701e6/im_afbe2ab37a93ed9a,Catei/pt_2b201f5ba69701e6,1,0,M5,0,0,0.00439223,Toracica Ventrodorsal
+Catei/pt_3313f936d0b8766b/im_47fba4ff7e82f33a,Catei/pt_3313f936d0b8766b,1,0,M5,0,0,0.01166747,Lombara Ventrodorsal
+Catei/pt_3313f936d0b8766b/im_bf0dc6d7bab603fa,Catei/pt_3313f936d0b8766b,1,0,M5,0,0,0.06418714,Soldul dorsoventral
+Catei/pt_3313f936d0b8766b/im_f404a91838704c42,Catei/pt_3313f936d0b8766b,1,0,M5,0,0,0.04978212,Other
+Catei/pt_36ed6bc7a45e41f6/im_47fd45b382e12e0d,Catei/pt_36ed6bc7a45e41f6,1,0,M5,0,0,0.50481123,Other
+Catei/pt_36ed6bc7a45e41f6/im_4d0504346790db73,Catei/pt_36ed6bc7a45e41f6,1,0,M5,0,0,0.72595358,Other
+Catei/pt_36ed6bc7a45e41f6/im_9d8b8bb8ffcd993a,Catei/pt_36ed6bc7a45e41f6,1,0,M5,0,0,0.91590881,Other
+Catei/pt_3a8889c3547473f6/im_2a1e64aadabf2263,Catei/pt_3a8889c3547473f6,1,0,M5,0,0,0.03711397,Soldul dorsoventral
+Catei/pt_3a8889c3547473f6/im_88c7be3282fe7075,Catei/pt_3a8889c3547473f6,1,0,M5,0,0,0.01759805,Lombara Ventrodorsal
+Catei/pt_3a8889c3547473f6/im_96900f500c50c07f,Catei/pt_3a8889c3547473f6,1,0,M5,0,0,0.04357532,Lombara Lateral
+Catei/pt_3a8889c3547473f6/im_e052380d4ec97778,Catei/pt_3a8889c3547473f6,1,0,M5,0,0,0.02861860,Sold Ventrodorsal
+Catei/pt_3ced46f2fd6ad94d/im_020a0c09416dc10f,Catei/pt_3ced46f2fd6ad94d,1,0,M5,1,0,0.89201963,Lateralele lombare
+Catei/pt_3ced46f2fd6ad94d/im_3eb4c0198aef55e7,Catei/pt_3ced46f2fd6ad94d,1,0,M5,1,0,0.88633013,Lateralele lombare
+Catei/pt_3ced46f2fd6ad94d/im_58971d6b7f6acc08,Catei/pt_3ced46f2fd6ad94d,1,0,M5,1,0,0.93359816,Lateralele lombare
+Catei/pt_3ced46f2fd6ad94d/im_8532c41d9549bb90,Catei/pt_3ced46f2fd6ad94d,1,0,M5,1,0,0.96521795,Ventrodorsal lombar
+Catei/pt_3fb2c68da0a16b25/im_804cb6a531f7bbc4,Catei/pt_3fb2c68da0a16b25,1,0,M5,0,0,0.02243869,Lombara Lateral
+Catei/pt_3fb2c68da0a16b25/im_874daa4d9e4c3228,Catei/pt_3fb2c68da0a16b25,1,0,M5,0,0,0.03577858,Lombara Ventrodorsal
+Catei/pt_3fb2c68da0a16b25/im_ee730fd978974947,Catei/pt_3fb2c68da0a16b25,1,0,M5,0,0,0.14941327,Abdomen Lateral
+Catei/pt_423784b31b7ecb74/im_594472e428efc97c,Catei/pt_423784b31b7ecb74,1,0,M5,0,0,0.34242442,Sold Lateral
+Catei/pt_423784b31b7ecb74/im_ca550a99b9189ffb,Catei/pt_423784b31b7ecb74,1,0,M5,0,0,0.05579193,Cot mediolateral
+Catei/pt_423784b31b7ecb74/im_cfd2268734090e4b,Catei/pt_423784b31b7ecb74,1,0,M5,0,0,0.06080314,Sold Ventrodorsal
+Catei/pt_499e9ae84ff95c66/im_3b9da85a7d9d4f70,Catei/pt_499e9ae84ff95c66,1,0,M5,0,0,0.03250674,Lombara Ventrodorsal
+Catei/pt_499e9ae84ff95c66/im_7856f637d41a011f,Catei/pt_499e9ae84ff95c66,1,0,M5,0,0,0.06758589,Femur mediolateral
+Catei/pt_499e9ae84ff95c66/im_931a77008b7d289d,Catei/pt_499e9ae84ff95c66,1,0,M5,0,0,0.36699432,Lombara Lateral
+Catei/pt_606637e4dc935d27/im_4061e2aa104371d2,Catei/pt_606637e4dc935d27,1,0,M5,0,0,0.01644636,Torace Lateral
+Catei/pt_606637e4dc935d27/im_7e2658b244d5fabe,Catei/pt_606637e4dc935d27,1,0,M5,0,0,0.02889422,Torace Dorsoventral
+Catei/pt_606637e4dc935d27/im_ba7fbc37ac6bfa6c,Catei/pt_606637e4dc935d27,1,0,M5,0,0,0.00852620,Torace Lateral
+Catei/pt_65ebbe46aba93f2e/im_21854161ae566ecb,Catei/pt_65ebbe46aba93f2e,1,0,M5,0,0,0.40250775,Bronhografie
+Catei/pt_65ebbe46aba93f2e/im_34d7d8a3a5c9fd6c,Catei/pt_65ebbe46aba93f2e,1,0,M5,0,0,0.27661917,Torace Lateral
+Catei/pt_746586e5561cba98/im_06e832f91820f291,Catei/pt_746586e5561cba98,1,0,M5,0,0,0.04582811,Lombara Ventrodorsal
+Catei/pt_746586e5561cba98/im_4f0a9d74d0305889,Catei/pt_746586e5561cba98,1,0,M5,0,0,0.30604571,Um?r Lateral
+Catei/pt_746586e5561cba98/im_e903a525516b81d7,Catei/pt_746586e5561cba98,1,0,M5,0,0,0.09157600,Lombara Lateral
+Catei/pt_7620dcc3b200513c/im_2fe2ba7b9239c1fe,Catei/pt_7620dcc3b200513c,1,0,M5,0,0,0.47337303,Femur mediolateral
+Catei/pt_7620dcc3b200513c/im_41b4b72edff344bd,Catei/pt_7620dcc3b200513c,1,0,M5,0,0,0.12171513,Coada
+Catei/pt_7620dcc3b200513c/im_749df15c1525c0a4,Catei/pt_7620dcc3b200513c,1,0,M5,0,0,0.04150290,Abdomen Ventrodorsal
+Catei/pt_7620dcc3b200513c/im_8d4ac4585f2690e3,Catei/pt_7620dcc3b200513c,1,0,M5,0,0,0.04271019,Soldul dorsoventral
+Catei/pt_7620dcc3b200513c/im_d53c855d0d0d24c7,Catei/pt_7620dcc3b200513c,1,0,M5,0,0,0.19825882,Sold Ventrodorsal
+Catei/pt_969a77003addf258/im_23843e07fac6bc39,Catei/pt_969a77003addf258,1,0,M5,0,0,0.65028071,Angiocardiografie
+Catei/pt_969a77003addf258/im_5666699b460363e0,Catei/pt_969a77003addf258,1,0,M5,0,0,0.63522327,Bronhografie
+Catei/pt_969a77003addf258/im_e8228875ab3c1a1a,Catei/pt_969a77003addf258,1,0,M5,0,0,0.86770850,Bronhografie
+Catei/pt_b27745023bb4f753/im_271647fea3cc217d,Catei/pt_b27745023bb4f753,1,0,M5,0,0,0.01123932,Lombara Lateral
+Catei/pt_b27745023bb4f753/im_bbe51581f91fa4cc,Catei/pt_b27745023bb4f753,1,0,M5,0,0,0.01332306,Lombara Ventrodorsal
+Catei/pt_b7158cb27ceacf13/im_3a9dac422a67337a,Catei/pt_b7158cb27ceacf13,1,0,M5,0,0,0.03657355,Abdomen Lateral
+Catei/pt_b7158cb27ceacf13/im_542952bb4ef5a860,Catei/pt_b7158cb27ceacf13,1,0,M5,0,0,0.02114516,Abdomen Ventrodorsal
+Catei/pt_b7158cb27ceacf13/im_d9d4e53f52af9f73,Catei/pt_b7158cb27ceacf13,1,0,M5,0,0,0.97446477,Craniocaudal femur
+Catei/pt_cccf6d05526b9949/im_018edcfc2df52bdd,Catei/pt_cccf6d05526b9949,1,0,M5,1,0,0.96044207,Genunchi tangen?ial
+Catei/pt_cccf6d05526b9949/im_45b94f8891ab62db,Catei/pt_cccf6d05526b9949,1,0,M5,1,0,0.68235004,Genunchi mediolateral
+Catei/pt_d88290615021b368/im_262ea192d15d1b29,Catei/pt_d88290615021b368,1,0,M5,0,0,0.01658368,Sold Lateral
+Catei/pt_d88290615021b368/im_3ff018e8edce030d,Catei/pt_d88290615021b368,1,0,M5,0,0,0.06256726,Cot mediolateral
+Catei/pt_d88290615021b368/im_45c1a535eedf0321,Catei/pt_d88290615021b368,1,0,M5,0,0,0.06052438,Ffemur Craniocaudal
+Catei/pt_d88290615021b368/im_5776c8a47845ebe5,Catei/pt_d88290615021b368,1,0,M5,0,0,0.03042232,Sold Ventrodorsal
+Catei/pt_d88290615021b368/im_613eac8ccd8f3dbc,Catei/pt_d88290615021b368,1,0,M5,0,0,0.08281429,Soldul dorsoventral
+Pisici/pt_0a8a7a231533e43d/im_21220f119f84c912,Pisici/pt_0a8a7a231533e43d,1,0,M5,1,1,0.02069467,Lombara Ventrodorsal
+Pisici/pt_0a8a7a231533e43d/im_9bd9aec6cd89a949,Pisici/pt_0a8a7a231533e43d,1,0,M5,1,1,0.11438970,Other
+Pisici/pt_0a8a7a231533e43d/im_c71b699c6d1f0b7d,Pisici/pt_0a8a7a231533e43d,1,0,M5,1,1,0.44705346,Femurul mediolateral
+Pisici/pt_0f9d2b3237b66199/im_983070212607fc3b,Pisici/pt_0f9d2b3237b66199,1,0,M5,1,1,0.93089521,Cot Craniocaudala
+Pisici/pt_0f9d2b3237b66199/im_99c3630d61986700,Pisici/pt_0f9d2b3237b66199,1,0,M5,1,1,0.66554987,Sold Ventrodorsal
+Pisici/pt_0f9d2b3237b66199/im_f984143e502014a1,Pisici/pt_0f9d2b3237b66199,1,0,M5,1,1,0.19479755,Cubito / Radio Mediolateral
+Pisici/pt_13715cd756f8ca38/im_1ef5e22956eb1b79,Pisici/pt_13715cd756f8ca38,1,0,M5,0,1,0.03895348,Cot mediolateral
+Pisici/pt_13715cd756f8ca38/im_2c7eb4001a68c87f,Pisici/pt_13715cd756f8ca38,1,0,M5,0,1,0.09086534,Cot Craniocaudal
+Pisici/pt_1768ef25fbed0b1f/im_23d3c369f8691a76,Pisici/pt_1768ef25fbed0b1f,1,0,M5,1,1,0.97883958,Other
+Pisici/pt_1768ef25fbed0b1f/im_5b7ddfb28ff99243,Pisici/pt_1768ef25fbed0b1f,1,0,M5,1,1,0.91745996,Genunchi mediolateral
+Pisici/pt_1768ef25fbed0b1f/im_f41a89fc43c30eae,Pisici/pt_1768ef25fbed0b1f,1,0,M5,1,1,0.97201544,Sold Ventrodorsal
+Pisici/pt_280d2bc32ab7a15a/im_3aadd66bf4611c55,Pisici/pt_280d2bc32ab7a15a,1,0,M5,0,1,0.13278002,Soldul dorsoventral
+Pisici/pt_280d2bc32ab7a15a/im_41f30c8277cbe1c4,Pisici/pt_280d2bc32ab7a15a,1,0,M5,0,1,0.07122647,Sold Ventrodorsal
+Pisici/pt_280d2bc32ab7a15a/im_d061e4289dbefdb2,Pisici/pt_280d2bc32ab7a15a,1,0,M5,0,1,0.22059052,Stomac Lateral
+Pisici/pt_329ddd5dcb4432a4/im_49491474be50be23,Pisici/pt_329ddd5dcb4432a4,1,0,M5,1,1,0.43529254,Soldul dorsoventral
+Pisici/pt_329ddd5dcb4432a4/im_94fedccea5059e4c,Pisici/pt_329ddd5dcb4432a4,1,0,M5,1,1,0.96003854,Lateralele lombare
+Pisici/pt_329ddd5dcb4432a4/im_ac3002623971a647,Pisici/pt_329ddd5dcb4432a4,1,0,M5,1,1,0.88852441,Ventrodorsal lombar
+Pisici/pt_329ddd5dcb4432a4/im_cd9b0a780ea0371b,Pisici/pt_329ddd5dcb4432a4,1,0,M5,1,1,0.85031319,Soldul dorsoventral
+Pisici/pt_3f64f61d72f23294/im_03cc098d4a3f498e,Pisici/pt_3f64f61d72f23294,1,0,M5,1,1,0.67564684,Art. Tarso Dorsoplantar
+Pisici/pt_3f64f61d72f23294/im_bd5cac387a205452,Pisici/pt_3f64f61d72f23294,1,0,M5,1,1,0.61682606,Art. Tarso Dorsoplantar
+Pisici/pt_44b91026b4de952f/im_7eec6ad9973ee622,Pisici/pt_44b91026b4de952f,1,0,M5,1,1,0.95748776,Ventrodorsal lombar
+Pisici/pt_44b91026b4de952f/im_ff9ae18657d5a264,Pisici/pt_44b91026b4de952f,1,0,M5,1,1,0.91209841,Genunchi mediolateral
+Pisici/pt_4b3e174dadc65e31/im_2cccff56065f1644,Pisici/pt_4b3e174dadc65e31,1,0,M5,1,1,0.64341372,Sold Ventrodorsal
+Pisici/pt_4b3e174dadc65e31/im_895acf893cee9369,Pisici/pt_4b3e174dadc65e31,1,0,M5,1,1,0.66624951,Soldul dorsoventral
+Pisici/pt_4c0ffbcf12fa633a/im_5f9818d32b63cd18,Pisici/pt_4c0ffbcf12fa633a,1,0,M5,1,1,0.92068279,Lateral Thoracic
+Pisici/pt_4c0ffbcf12fa633a/im_94f361f4fd8ba9b2,Pisici/pt_4c0ffbcf12fa633a,1,0,M5,1,1,0.99524975,Ventrodorsal lombar
+Pisici/pt_4c0ffbcf12fa633a/im_98a642f8be71c4ae,Pisici/pt_4c0ffbcf12fa633a,1,0,M5,1,1,0.99029756,Lateralele lombare
+Pisici/pt_76d1e2d5a9033b8e/im_090ae54b45fd56d2,Pisici/pt_76d1e2d5a9033b8e,1,0,M5,1,1,0.85813713,Genunchi mediolateral
+Pisici/pt_76d1e2d5a9033b8e/im_0e8f0e0dd9846320,Pisici/pt_76d1e2d5a9033b8e,1,0,M5,1,1,0.93862021,Soldul lateral
+Pisici/pt_76d1e2d5a9033b8e/im_3e86be543de148de,Pisici/pt_76d1e2d5a9033b8e,1,0,M5,1,1,0.55954874,Cot Craniocaudala
+Pisici/pt_76d1e2d5a9033b8e/im_8a1142ced3d94800,Pisici/pt_76d1e2d5a9033b8e,1,0,M5,1,1,0.40108150,Cot Craniocaudala
+Pisici/pt_76d1e2d5a9033b8e/im_9ccd28aace344f42,Pisici/pt_76d1e2d5a9033b8e,1,0,M5,1,1,0.63975596,Cubito / Radio Mediolateral
+Pisici/pt_76d1e2d5a9033b8e/im_ba99bb0d6305795a,Pisici/pt_76d1e2d5a9033b8e,1,0,M5,1,1,0.66200548,Cot mediolateral
+Pisici/pt_76d1e2d5a9033b8e/im_c6d0c02610319a3f,Pisici/pt_76d1e2d5a9033b8e,1,0,M5,1,1,0.81275296,Sold Ventrodorsal
+Pisici/pt_76d1e2d5a9033b8e/im_d2c604edd56ba553,Pisici/pt_76d1e2d5a9033b8e,1,0,M5,1,1,0.49007747,Cubito / Radio Craneocaudal
+Pisici/pt_76d1e2d5a9033b8e/im_f679d7813a132175,Pisici/pt_76d1e2d5a9033b8e,1,0,M5,1,1,0.59134495,Sold Ventrodorsal
+Pisici/pt_791ab87141c7753e/im_3b1bc6430c80ea6d,Pisici/pt_791ab87141c7753e,1,0,M5,1,1,0.98444337,Humero mediolateral
+Pisici/pt_791ab87141c7753e/im_eea133c19e10320b,Pisici/pt_791ab87141c7753e,1,0,M5,1,1,0.91752815,Humero  caudocranial
+Pisici/pt_8a12a302492c49d7/im_67cefd5143b7eb01,Pisici/pt_8a12a302492c49d7,1,0,M5,1,1,0.95397252,Lateralele lombare
+Pisici/pt_8a12a302492c49d7/im_7058ff74e10072ec,Pisici/pt_8a12a302492c49d7,1,0,M5,1,1,0.96813321,Ventrodorsal lombar
+Pisici/pt_8a12a302492c49d7/im_eb6d3b52a190f21e,Pisici/pt_8a12a302492c49d7,1,0,M5,1,1,0.87191474,Ventrodorsal lombar
+Pisici/pt_8b7596bcc5b5417c/im_9669a62fc09d64da,Pisici/pt_8b7596bcc5b5417c,1,0,M5,1,1,0.99246693,Torace Lateral
+Pisici/pt_8b7596bcc5b5417c/im_a7ebdf417f2c5d6e,Pisici/pt_8b7596bcc5b5417c,1,0,M5,1,1,0.98761678,Torace Ventrodorsal
+Pisici/pt_8becb0a0cab1d1d9/im_bebd9d2d863213d6,Pisici/pt_8becb0a0cab1d1d9,1,0,M5,1,1,0.99046481,Abdomen Lateral
+Pisici/pt_a025ca628a9ccb3c/im_2236d03f52906847,Pisici/pt_a025ca628a9ccb3c,1,0,M5,1,1,0.82245582,Craniocaudal femur
+Pisici/pt_a025ca628a9ccb3c/im_307dd8b60f3fbace,Pisici/pt_a025ca628a9ccb3c,1,0,M5,1,1,0.65107608,Abdomen Lateral Gestational
+Pisici/pt_a025ca628a9ccb3c/im_d279ba118ad6454f,Pisici/pt_a025ca628a9ccb3c,1,0,M5,1,1,0.45360726,Abdomen Ventrodorsal
+Pisici/pt_a025ca628a9ccb3c/im_e8f94d60a9c0c490,Pisici/pt_a025ca628a9ccb3c,1,0,M5,1,1,0.95549643,Abdomen Lateral
+Catei/pt_0e56d447808e9800/im_3815cb40ab744cd7,Catei/pt_0e56d447808e9800,1,1,M5,0,0,0.03490100,Craniu Dorsoventral
+Catei/pt_0e56d447808e9800/im_db8175c4d83cc5f3,Catei/pt_0e56d447808e9800,1,1,M5,0,0,0.02066663,Craniu Dorsoventral
+Catei/pt_28023b611e1b825b/im_093442c3030588dc,Catei/pt_28023b611e1b825b,1,1,M5,0,0,0.10012243,Lombara Ventrodorsal
+Catei/pt_28023b611e1b825b/im_3e96a2de3a3e71e6,Catei/pt_28023b611e1b825b,1,1,M5,0,0,0.05880386,Sold Ventrodorsal
+Catei/pt_28023b611e1b825b/im_545e95c8d08dae83,Catei/pt_28023b611e1b825b,1,1,M5,0,0,0.02046651,Coada
+Catei/pt_28023b611e1b825b/im_5e9d6df5c7f9a47e,Catei/pt_28023b611e1b825b,1,1,M5,0,0,0.12661129,Soldul dorsoventral
+Catei/pt_28023b611e1b825b/im_8346afcb73f18132,Catei/pt_28023b611e1b825b,1,1,M5,0,0,0.05880386,Sold Ventrodorsal
+Catei/pt_28023b611e1b825b/im_93e8f18b09b4974a,Catei/pt_28023b611e1b825b,1,1,M5,0,0,0.09550279,Lombara Lateral
+Catei/pt_28023b611e1b825b/im_bdb6550d86540590,Catei/pt_28023b611e1b825b,1,1,M5,0,0,0.09550279,Lombara Lateral
+Catei/pt_28023b611e1b825b/im_ce8f24c59f8ac199,Catei/pt_28023b611e1b825b,1,1,M5,0,0,0.02046651,Coada
+Catei/pt_28023b611e1b825b/im_d9ec6eacd5f33cdd,Catei/pt_28023b611e1b825b,1,1,M5,0,0,0.12661129,Soldul dorsoventral
+Catei/pt_28023b611e1b825b/im_e014d0f5a4a83fd5,Catei/pt_28023b611e1b825b,1,1,M5,0,0,0.10012243,Lombara Ventrodorsal
+Catei/pt_4f656493493c071e/im_5f2ce726c6ac0a04,Catei/pt_4f656493493c071e,1,1,M5,0,0,0.05418118,Torace Lateral
+Catei/pt_4f656493493c071e/im_6c058d1a6cfe11fd,Catei/pt_4f656493493c071e,1,1,M5,0,0,0.02311404,Torace Dorsoventral
+Catei/pt_4f656493493c071e/im_8479c8cebaa20325,Catei/pt_4f656493493c071e,1,1,M5,0,0,0.05922642,Torace Lateral
+Catei/pt_4f656493493c071e/im_d1c022cc32aa3bf6,Catei/pt_4f656493493c071e,1,1,M5,0,0,0.05641832,Torace Lateral
+Catei/pt_57c4b2db479157d4/im_518842d306eb018d,Catei/pt_57c4b2db479157d4,1,1,M5,0,0,0.02776883,Lombara Ventrodorsal
+Catei/pt_57c4b2db479157d4/im_bbb8ac8daf451fd4,Catei/pt_57c4b2db479157d4,1,1,M5,0,0,0.47885859,Lombara Lateral
+Catei/pt_5f8e364134002121/im_9c982c50dee5086a,Catei/pt_5f8e364134002121,1,1,M5,0,0,0.27735156,Ffemur Craniocaudal
+Catei/pt_5f8e364134002121/im_f4978e5929b34e45,Catei/pt_5f8e364134002121,1,1,M5,0,0,0.09135700,Femur mediolateral
+Catei/pt_7241d371f2c5cb17/im_05e236398171782c,Catei/pt_7241d371f2c5cb17,1,1,M5,0,0,0.17308722,Stomac Lateral
+Catei/pt_7241d371f2c5cb17/im_b05fa29a876d8d25,Catei/pt_7241d371f2c5cb17,1,1,M5,0,0,0.97753048,Stomac Lateral
+Catei/pt_7241d371f2c5cb17/im_bb0e7e657e384e15,Catei/pt_7241d371f2c5cb17,1,1,M5,0,0,0.90189463,Intestin Lateral
+Catei/pt_7597f439fae61bad/im_3793be44000bb8a2,Catei/pt_7597f439fae61bad,1,1,M5,0,0,0.13622648,Cot Craniocaudal
+Catei/pt_7597f439fae61bad/im_b8a98ab0701fab3f,Catei/pt_7597f439fae61bad,1,1,M5,0,0,0.62436551,Humero mediolateral
+Catei/pt_82408be742141c40/im_213e167cee324893,Catei/pt_82408be742141c40,1,1,M5,0,0,0.02306872,Genunchi mediolateral
+Catei/pt_82408be742141c40/im_6466ec103ffd4c2b,Catei/pt_82408be742141c40,1,1,M5,0,0,0.04197160,Cubito / Radio Mediolateral
+Catei/pt_93602c3cac4641a5/im_3b6c02b9f57a6971,Catei/pt_93602c3cac4641a5,1,1,M5,0,0,0.01752138,Um?r Lateral
+Catei/pt_93602c3cac4641a5/im_a2bfc5da27b205f4,Catei/pt_93602c3cac4641a5,1,1,M5,0,0,0.04560269,Um?r Lateral
+Catei/pt_93602c3cac4641a5/im_da8e49f541103271,Catei/pt_93602c3cac4641a5,1,1,M5,0,0,0.02848863,Lombara Ventrodorsal
+Catei/pt_93602c3cac4641a5/im_dcd5ff9294718ea7,Catei/pt_93602c3cac4641a5,1,1,M5,0,0,0.53804100,Humero caudocranial
+Catei/pt_93602c3cac4641a5/im_f23443bd2c2b994b,Catei/pt_93602c3cac4641a5,1,1,M5,0,0,0.08907971,Sold Lateral
+Catei/pt_9caeeb9c97d1b5ad/im_0f3bde523a1eb8b8,Catei/pt_9caeeb9c97d1b5ad,1,1,M5,0,0,0.14826623,Tibia / Perone Mediolateral
+Catei/pt_a597a4ed66435484/im_19450ed59b67b0bf,Catei/pt_a597a4ed66435484,1,1,M5,0,0,0.16599213,Lombara Lateral
+Catei/pt_a597a4ed66435484/im_225cfb7bb5598545,Catei/pt_a597a4ed66435484,1,1,M5,0,0,0.02619955,Lombara Ventrodorsal
+Catei/pt_a597a4ed66435484/im_485eb121a865dcfd,Catei/pt_a597a4ed66435484,1,1,M5,0,0,0.18145055,Lombara Lateral
+Catei/pt_abf20f50079c54b8/im_149f73d152491043,Catei/pt_abf20f50079c54b8,1,1,M5,0,0,0.90136802,Lombara Lateral
+Catei/pt_abf20f50079c54b8/im_15fd57d828e16edd,Catei/pt_abf20f50079c54b8,1,1,M5,0,0,0.90136802,Lombara Lateral
+Catei/pt_abf20f50079c54b8/im_466ef5a733b4e740,Catei/pt_abf20f50079c54b8,1,1,M5,0,0,0.33902305,Other
+Catei/pt_abf20f50079c54b8/im_58110731ddee4b1a,Catei/pt_abf20f50079c54b8,1,1,M5,0,0,0.04992490,Lombara Ventrodorsal
+Catei/pt_abf20f50079c54b8/im_5cacad8fec428c0f,Catei/pt_abf20f50079c54b8,1,1,M5,0,0,0.03120312,Abdomen Ventrodorsal
+Catei/pt_abf20f50079c54b8/im_b2c4b9ccb5adba25,Catei/pt_abf20f50079c54b8,1,1,M5,0,0,0.04992490,Lombara Ventrodorsal
+Catei/pt_abf20f50079c54b8/im_f51ef3d3fc66331c,Catei/pt_abf20f50079c54b8,1,1,M5,0,0,0.33902305,Other
+Catei/pt_ac2e4f03ea2a6b2d/im_7575d1c778167410,Catei/pt_ac2e4f03ea2a6b2d,1,1,M5,0,0,0.01968789,Um?r
+Catei/pt_ac2e4f03ea2a6b2d/im_971455d314b0ffdd,Catei/pt_ac2e4f03ea2a6b2d,1,1,M5,0,0,0.06785074,Humero caudocranial
+Catei/pt_ac2e4f03ea2a6b2d/im_acc438d54f2b5048,Catei/pt_ac2e4f03ea2a6b2d,1,1,M5,0,0,0.13007213,Humero mediolateral
+Catei/pt_ad11c7e31beb5cbe/im_0d4ca5964dba62fa,Catei/pt_ad11c7e31beb5cbe,1,1,M5,0,0,0.07730271,Other
+Catei/pt_ad11c7e31beb5cbe/im_4eddec96ea8f9ecf,Catei/pt_ad11c7e31beb5cbe,1,1,M5,0,0,0.03974769,Lombara Ventrodorsal
+Catei/pt_ad11c7e31beb5cbe/im_558c3c5f968da258,Catei/pt_ad11c7e31beb5cbe,1,1,M5,0,0,0.04134616,Craniu Ventrodostal
+Catei/pt_ad11c7e31beb5cbe/im_5a41b11c189489c3,Catei/pt_ad11c7e31beb5cbe,1,1,M5,0,0,0.03679968,Toracica Ventrodorsal
+Catei/pt_ad11c7e31beb5cbe/im_861a0f6ab11aa777,Catei/pt_ad11c7e31beb5cbe,1,1,M5,0,0,0.03315227,Cervicala Ventrodorsal
+Catei/pt_c33ce82302006ac3/im_475d08b87a72ba06,Catei/pt_c33ce82302006ac3,1,1,M5,0,0,0.05533347,Abdomen Lateral Gestational
+Catei/pt_c33ce82302006ac3/im_c231f48ecdd57ad9,Catei/pt_c33ce82302006ac3,1,1,M5,0,0,0.02057179,Abdomen Dorsoventral Gestational
+Catei/pt_cebd84091c093257/im_407d8be8ade963b7,Catei/pt_cebd84091c093257,1,1,M5,0,0,0.01767020,Cervicala Ventrodorsal
+Catei/pt_cebd84091c093257/im_a531886f5f74abc8,Catei/pt_cebd84091c093257,1,1,M5,0,0,0.01719112,Lombara Ventrodorsal
+Catei/pt_cebd84091c093257/im_cd677ca6006aa13f,Catei/pt_cebd84091c093257,1,1,M5,0,0,0.14978886,Lombara Lateral
+Catei/pt_cebd84091c093257/im_f0624d65ba2bd9a9,Catei/pt_cebd84091c093257,1,1,M5,0,0,0.02491265,Lombara Lateral
+Catei/pt_d5942051bd87e03d/im_3509cf6f43dbff2f,Catei/pt_d5942051bd87e03d,1,1,M5,0,0,0.02367596,Craniu Lateral
+Catei/pt_d5942051bd87e03d/im_489dbd4b6abefa77,Catei/pt_d5942051bd87e03d,1,1,M5,0,0,0.01596146,Other
+Catei/pt_d5942051bd87e03d/im_9f870c510cc7c891,Catei/pt_d5942051bd87e03d,1,1,M5,0,0,0.00484533,Maxilar Ventrodorsal
+Catei/pt_dedc6c28b1a507b4/im_3b5fee4554e53811,Catei/pt_dedc6c28b1a507b4,1,1,M5,0,0,0.02285992,Lombara Lateral
+Catei/pt_dedc6c28b1a507b4/im_a24bf30eb07fb5b1,Catei/pt_dedc6c28b1a507b4,1,1,M5,0,0,0.03167352,Toracica Lateral
+Catei/pt_dedc6c28b1a507b4/im_bb12f5a7e0977f20,Catei/pt_dedc6c28b1a507b4,1,1,M5,0,0,0.02611922,Cervicala Lateral
+Catei/pt_dedc6c28b1a507b4/im_d4395b1a9db2e1a1,Catei/pt_dedc6c28b1a507b4,1,1,M5,0,0,0.01337931,Toracica Lateral
+Catei/pt_ed3fd2f9cc733244/im_5155555e7f2f7dde,Catei/pt_ed3fd2f9cc733244,1,1,M5,0,0,0.11536643,Ffemur Craniocaudal
+Catei/pt_ed3fd2f9cc733244/im_8a5ae9b11a6990a2,Catei/pt_ed3fd2f9cc733244,1,1,M5,0,0,0.02506965,Sold Ventrodorsal
+Catei/pt_ed3fd2f9cc733244/im_97e598f761858a31,Catei/pt_ed3fd2f9cc733244,1,1,M5,0,0,0.01457132,Lombara Ventrodorsal
+Catei/pt_f7b41681ae340fe2/im_374c0342f3cbd41b,Catei/pt_f7b41681ae340fe2,1,1,M5,0,0,0.04510317,Torace Lateral
+Catei/pt_f7b41681ae340fe2/im_a60d734fda71dd61,Catei/pt_f7b41681ae340fe2,1,1,M5,0,0,0.03465213,Torace Dorsoventral
+Pisici/pt_1f87a3b7b6bd0242/im_82b1f9cef2497b59,Pisici/pt_1f87a3b7b6bd0242,1,1,M5,1,1,0.97444499,Ventrodorsal de col uterin
+Pisici/pt_1f87a3b7b6bd0242/im_d5bd421938b94275,Pisici/pt_1f87a3b7b6bd0242,1,1,M5,1,1,0.97801375,Laterolateralul cervical
+Pisici/pt_3dbbe639c7a2df11/im_2be874ef63628e13,Pisici/pt_3dbbe639c7a2df11,1,1,M5,1,1,0.96190053,Abdomen Lateral
+Pisici/pt_3dbbe639c7a2df11/im_b743926ace35eb28,Pisici/pt_3dbbe639c7a2df11,1,1,M5,1,1,0.89987898,Torace Lateral
+Pisici/pt_3dbbe639c7a2df11/im_c74b1fff3134cd9a,Pisici/pt_3dbbe639c7a2df11,1,1,M5,1,1,0.94806802,Torace Lateral
+Pisici/pt_3dbbe639c7a2df11/im_fd2c0b7b95bef6d6,Pisici/pt_3dbbe639c7a2df11,1,1,M5,1,1,0.92653978,Abdomen Lateral
+Pisici/pt_6720b03a92c327e0/im_7376fff6f6efcfe7,Pisici/pt_6720b03a92c327e0,1,1,M5,1,1,0.54079032,Humero mediolateral
+Pisici/pt_6720b03a92c327e0/im_8d3ddff4c96e16a7,Pisici/pt_6720b03a92c327e0,1,1,M5,1,1,0.94501615,Abdomen Lateral
+Pisici/pt_6bdc70d7e67194f9/im_bf6c8ec3d8c4eef1,Pisici/pt_6bdc70d7e67194f9,1,1,M5,0,1,0.05874322,Lombara Ventrodorsal
+Pisici/pt_6bdc70d7e67194f9/im_fabddeb372cc8801,Pisici/pt_6bdc70d7e67194f9,1,1,M5,0,1,0.17460886,Lombara Lateral
+Pisici/pt_86088922d2152578/im_5fab495576bb22b7,Pisici/pt_86088922d2152578,1,1,M5,1,1,0.93841839,Cot mediolateral
+Pisici/pt_86088922d2152578/im_685cfc3630cc4a8c,Pisici/pt_86088922d2152578,1,1,M5,1,1,0.99410349,Cubito / Radio Mediolateral
+Pisici/pt_86088922d2152578/im_6eb75892660f0802,Pisici/pt_86088922d2152578,1,1,M5,1,1,0.96822041,Cot mediolateral
+Pisici/pt_9f1bea3d84f5e343/im_8d32ae94f9ee0f26,Pisici/pt_9f1bea3d84f5e343,1,1,M5,1,1,0.76640123,Ventrodorsal de col uterin
+Pisici/pt_9f1bea3d84f5e343/im_b39ee93a9e20c8ae,Pisici/pt_9f1bea3d84f5e343,1,1,M5,1,1,0.64618397,Ventrodorsal lombar
+Pisici/pt_9f1bea3d84f5e343/im_fc52dfcf3286a6fa,Pisici/pt_9f1bea3d84f5e343,1,1,M5,1,1,0.96423411,Abdomen  Dorsoventral Gestational
+Pisici/pt_a9ec6281e91aacca/im_3909980a98bcdb23,Pisici/pt_a9ec6281e91aacca,1,1,M5,1,1,0.70921183,Other
+Pisici/pt_a9ec6281e91aacca/im_7be02370e6ebde69,Pisici/pt_a9ec6281e91aacca,1,1,M5,1,1,0.92370778,Other
+Pisici/pt_a9ec6281e91aacca/im_ac7cc6f13a01150a,Pisici/pt_a9ec6281e91aacca,1,1,M5,1,1,0.98197818,Other
+Pisici/pt_a9ec6281e91aacca/im_cae60191f98bd486,Pisici/pt_a9ec6281e91aacca,1,1,M5,1,1,0.82822716,Other
+Pisici/pt_a9ec6281e91aacca/im_f3e8408c9c391e2a,Pisici/pt_a9ec6281e91aacca,1,1,M5,1,1,0.99189901,Cadera Ventrodorsal
+Pisici/pt_ae2919337b1453de/im_568a4e07f4dd3b0a,Pisici/pt_ae2919337b1453de,1,1,M5,1,1,0.80296087,Ventrodorsal lombar
+Pisici/pt_ae2919337b1453de/im_fc9c1f4b12ec3432,Pisici/pt_ae2919337b1453de,1,1,M5,1,1,0.68012249,Sold Ventrodorsal
+Pisici/pt_b3be5b854fecaa78/im_27c18ba6db930c60,Pisici/pt_b3be5b854fecaa78,1,1,M5,1,1,0.99600112,Abdomen Ventrodorsal
+Pisici/pt_b3be5b854fecaa78/im_83df16cb919d3e2d,Pisici/pt_b3be5b854fecaa78,1,1,M5,1,1,0.75367862,Ventrodorsal lombar
+Pisici/pt_b7ea11e0e30c178b/im_07752b082a29b62d,Pisici/pt_b7ea11e0e30c178b,1,1,M5,1,1,0.95029163,Torace Lateral
+Pisici/pt_b91e997f2a8f6f72/im_34d5dfd37bc55436,Pisici/pt_b91e997f2a8f6f72,1,1,M5,1,1,0.64741981,Femurul mediolateral
+Pisici/pt_b91e997f2a8f6f72/im_d9622df4d35e47b1,Pisici/pt_b91e997f2a8f6f72,1,1,M5,1,1,0.87723762,Craniocaudal genunchi
+Pisici/pt_b91e997f2a8f6f72/im_e5f9f9b3ceb868d7,Pisici/pt_b91e997f2a8f6f72,1,1,M5,1,1,0.70979095,Craniocaudal femur
+Pisici/pt_c459127aa2346ce1/im_320e4052cdebca0e,Pisici/pt_c459127aa2346ce1,1,1,M5,1,1,0.29310963,Other
+Pisici/pt_c459127aa2346ce1/im_6fd355f9d8f128b1,Pisici/pt_c459127aa2346ce1,1,1,M5,1,1,0.96950942,Femurul mediolateral
+Pisici/pt_c459127aa2346ce1/im_8333fc6c46fa5f22,Pisici/pt_c459127aa2346ce1,1,1,M5,1,1,0.94812959,Craniocaudal genunchi
+Pisici/pt_c459127aa2346ce1/im_9c503acc5e53304a,Pisici/pt_c459127aa2346ce1,1,1,M5,1,1,0.98161131,Craniocaudal femur
+Pisici/pt_dddb07fd4af4c647/im_5c3525ae710b7186,Pisici/pt_dddb07fd4af4c647,1,1,M5,1,1,0.34615886,Cot mediolateral
+Pisici/pt_dddb07fd4af4c647/im_e61616951c8e5787,Pisici/pt_dddb07fd4af4c647,1,1,M5,1,1,0.98699397,Cot Craniocaudala
+Pisici/pt_dddb07fd4af4c647/im_f0218d21c2e85eb9,Pisici/pt_dddb07fd4af4c647,1,1,M5,1,1,0.92760479,Cot Craniocaudala
+Pisici/pt_de1d441bd4863331/im_507224f0241f3078,Pisici/pt_de1d441bd4863331,1,1,M5,1,1,0.06591393,Abdomen Lateral Gestational
+Pisici/pt_de1d441bd4863331/im_63eb9cfe3800b6ab,Pisici/pt_de1d441bd4863331,1,1,M5,1,1,0.97122538,Genunchi mediolateral
+Pisici/pt_de1d441bd4863331/im_78daa2fe3aeda582,Pisici/pt_de1d441bd4863331,1,1,M5,1,1,0.04408047,Abdomen Ventrodorsal
+Pisici/pt_de1d441bd4863331/im_9d753464a06dd0ea,Pisici/pt_de1d441bd4863331,1,1,M5,1,1,0.36644316,Abdomen Lateral
+Pisici/pt_f4bbbc362aecd1b9/im_13e73668b79e3c62,Pisici/pt_f4bbbc362aecd1b9,1,1,M5,1,1,0.97396529,Ventrodorsal lombar
+Pisici/pt_f4bbbc362aecd1b9/im_50f18816ca59383e,Pisici/pt_f4bbbc362aecd1b9,1,1,M5,1,1,0.69717896,Soldul dorsoventral
+Pisici/pt_f4bbbc362aecd1b9/im_eb2576bea9439eff,Pisici/pt_f4bbbc362aecd1b9,1,1,M5,1,1,0.96303880,Lateralele lombare
+Pisici/pt_f6589cf6cba32f63/im_1c1c094396273b5e,Pisici/pt_f6589cf6cba32f63,1,1,M5,1,1,0.74776745,Ventrodorsal lombar
+Pisici/pt_f6589cf6cba32f63/im_57eafa32538a3bd5,Pisici/pt_f6589cf6cba32f63,1,1,M5,1,1,0.89843541,Soldul lateral
+Pisici/pt_fbfe5e92c1b110ea/im_e30fabbfd38d7163,Pisici/pt_fbfe5e92c1b110ea,1,1,M5,1,1,0.03336716,Torace Dorsoventral
+Catei/pt_08a345e297571ac4/im_0f7e29b851b6d04d,Catei/pt_08a345e297571ac4,1,2,M5,0,0,0.02426860,Toracica Lateral
+Catei/pt_08a345e297571ac4/im_36a3c4a5a89f573c,Catei/pt_08a345e297571ac4,1,2,M5,0,0,0.01157508,Toracica Lateral
+Catei/pt_08a345e297571ac4/im_4f757a18b5215693,Catei/pt_08a345e297571ac4,1,2,M5,0,0,0.01716722,Toracica Lateral
+Catei/pt_08a345e297571ac4/im_7391bd3c90576e0c,Catei/pt_08a345e297571ac4,1,2,M5,0,0,0.05255787,Toracica Lateral
+Catei/pt_08a345e297571ac4/im_e0d5b3ab7d411926,Catei/pt_08a345e297571ac4,1,2,M5,0,0,0.00957020,Toracica Lateral
+Catei/pt_08a345e297571ac4/im_fdde55b9f7c3d54a,Catei/pt_08a345e297571ac4,1,2,M5,0,0,0.01129499,Toracica Lateral
+Catei/pt_21d806fb07afc0ee/im_0cb31aeee0d6c495,Catei/pt_21d806fb07afc0ee,1,2,M5,0,0,0.08037686,Lombara Ventrodorsal
+Catei/pt_21d806fb07afc0ee/im_a020d096459f7f67,Catei/pt_21d806fb07afc0ee,1,2,M5,0,0,0.05302907,Lombara Lateral
+Catei/pt_21d806fb07afc0ee/im_cdfeb326d111421e,Catei/pt_21d806fb07afc0ee,1,2,M5,0,0,0.01795486,Toracica Ventrodorsal
+Catei/pt_2b4439357314a490/im_52c4f7a470ea0704,Catei/pt_2b4439357314a490,1,2,M5,0,0,0.31982076,Maxilar Ventrodorsal
+Catei/pt_2b4439357314a490/im_909a285551d714b7,Catei/pt_2b4439357314a490,1,2,M5,0,0,0.14024472,Craniu Ventrodostal
+Catei/pt_2b4439357314a490/im_9139b8b504129e0e,Catei/pt_2b4439357314a490,1,2,M5,0,0,0.26699126,Maxilar Lateral
+Catei/pt_2b64a798c386029c/im_207656e2a55c86e7,Catei/pt_2b64a798c386029c,1,2,M5,0,0,0.21639015,Other
+Catei/pt_2b64a798c386029c/im_2230d58198d4de61,Catei/pt_2b64a798c386029c,1,2,M5,0,0,0.16863261,Abdomen Ventrodorsal
+Catei/pt_2b64a798c386029c/im_6c9c1a3edd6c320c,Catei/pt_2b64a798c386029c,1,2,M5,0,0,0.12043905,Intestin Gros Lateral
+Catei/pt_6d3561ec8ecf9eb1/im_1e518a675aae14b8,Catei/pt_6d3561ec8ecf9eb1,1,2,M5,0,0,0.01726628,Soldul dorsoventral
+Catei/pt_6d3561ec8ecf9eb1/im_2841a482cf0ec128,Catei/pt_6d3561ec8ecf9eb1,1,2,M5,0,0,0.05193751,Other
+Catei/pt_6d3561ec8ecf9eb1/im_34d01b5530904dd3,Catei/pt_6d3561ec8ecf9eb1,1,2,M5,0,0,0.04174362,Lombara Ventrodorsal
+Catei/pt_6d3561ec8ecf9eb1/im_577c6610b91f6fa5,Catei/pt_6d3561ec8ecf9eb1,1,2,M5,0,0,0.03139414,Lombara Lateral
+Catei/pt_6d3561ec8ecf9eb1/im_874810838a4dfcaa,Catei/pt_6d3561ec8ecf9eb1,1,2,M5,0,0,0.00624035,Toracica Lateral
+Catei/pt_6d3561ec8ecf9eb1/im_8fb3c65a3e6409a2,Catei/pt_6d3561ec8ecf9eb1,1,2,M5,0,0,0.08385625,Coada
+Catei/pt_6d3561ec8ecf9eb1/im_a0b162881280db91,Catei/pt_6d3561ec8ecf9eb1,1,2,M5,0,0,0.33000380,Sold Ventrodorsal
+Catei/pt_6d3561ec8ecf9eb1/im_b1c5f325d39b2568,Catei/pt_6d3561ec8ecf9eb1,1,2,M5,0,0,0.07559679,Coada
+Catei/pt_6d3561ec8ecf9eb1/im_b83c7bacc1706f83,Catei/pt_6d3561ec8ecf9eb1,1,2,M5,0,0,0.02631989,Other
+Catei/pt_6d3561ec8ecf9eb1/im_dd1d64a5d3f0fe61,Catei/pt_6d3561ec8ecf9eb1,1,2,M5,0,0,0.31815335,Other
+Catei/pt_778816e2997481c1/im_023effb85de19ed9,Catei/pt_778816e2997481c1,1,2,M5,0,0,0.00420482,Torace Lateral
+Catei/pt_778816e2997481c1/im_4e515b85e9b96c69,Catei/pt_778816e2997481c1,1,2,M5,0,0,0.00244238,Torace Lateral
+Catei/pt_778816e2997481c1/im_dfaf4146b48b0516,Catei/pt_778816e2997481c1,1,2,M5,0,0,0.03482476,Torace Ventrodorsal
+Catei/pt_7c11ac92b52e04dd/im_06eb028c44992ec8,Catei/pt_7c11ac92b52e04dd,1,2,M5,0,0,0.20164809,Cot mediolateral
+Catei/pt_7c11ac92b52e04dd/im_31e49ca0b7f239c0,Catei/pt_7c11ac92b52e04dd,1,2,M5,0,0,0.07336327,Humero mediolateral
+Catei/pt_9eafe497d69dba30/im_05b7c88ec5d25f34,Catei/pt_9eafe497d69dba30,1,2,M5,0,0,0.01769059,Sold Lateral
+Catei/pt_9eafe497d69dba30/im_6f76079bae95d36d,Catei/pt_9eafe497d69dba30,1,2,M5,0,0,0.04028876,Lombara Lateral
+Catei/pt_9eafe497d69dba30/im_7473783a2ac6f8e4,Catei/pt_9eafe497d69dba30,1,2,M5,0,0,0.11121880,Toracica Ventrodorsal
+Catei/pt_9eafe497d69dba30/im_7d6366847c09c14d,Catei/pt_9eafe497d69dba30,1,2,M5,0,0,0.08436068,Toracica Lateral
+Catei/pt_9eafe497d69dba30/im_de2c5e1c85239596,Catei/pt_9eafe497d69dba30,1,2,M5,0,0,0.02731721,Lombara Lateral
+Catei/pt_9eafe497d69dba30/im_fa7d2e918e4987cd,Catei/pt_9eafe497d69dba30,1,2,M5,0,0,0.11926933,Cervicala Ventrodorsal
+Catei/pt_a6701b2cdd59815c/im_d48f6d3f5dd512d6,Catei/pt_a6701b2cdd59815c,1,2,M5,0,0,0.02773786,Humero caudocranial
+Catei/pt_acf047f17a753800/im_319af462ada2ff65,Catei/pt_acf047f17a753800,1,2,M5,0,0,0.23760587,Craniu Dorsoventral
+Catei/pt_acf047f17a753800/im_33af64263f03a1a7,Catei/pt_acf047f17a753800,1,2,M5,0,0,0.19629306,Maxilar Ventrodorsal
+Catei/pt_acf047f17a753800/im_6fca98fe05ae0af7,Catei/pt_acf047f17a753800,1,2,M5,0,0,0.16709617,Craniu Lateral
+Catei/pt_acf047f17a753800/im_823142b1051d8b96,Catei/pt_acf047f17a753800,1,2,M5,0,0,0.24864434,Craniu Lateral
+Catei/pt_b331a32465b623a6/im_183fe98a5c0f9211,Catei/pt_b331a32465b623a6,1,2,M5,0,0,0.41041613,Lombara Lateral
+Catei/pt_b331a32465b623a6/im_8f19297231a5daaa,Catei/pt_b331a32465b623a6,1,2,M5,0,0,0.44298014,Lombara Ventrodorsal
+Catei/pt_b331a32465b623a6/im_955e4b459fb38b65,Catei/pt_b331a32465b623a6,1,2,M5,0,0,0.42419508,Lombara Ventrodorsal
+Catei/pt_b331a32465b623a6/im_d868feb941d79d1d,Catei/pt_b331a32465b623a6,1,2,M5,0,0,0.38083494,Lombara Lateral
+Catei/pt_b4720da2e7aa16a7/im_54422ecb19576727,Catei/pt_b4720da2e7aa16a7,1,2,M5,0,0,0.47849295,Laringe
+Catei/pt_b4720da2e7aa16a7/im_78308f1544863e0e,Catei/pt_b4720da2e7aa16a7,1,2,M5,0,0,0.46756601,Toracica Lateral
+Catei/pt_b4720da2e7aa16a7/im_8890cb2a86ec34cf,Catei/pt_b4720da2e7aa16a7,1,2,M5,0,0,0.03761581,Toracica Lateral
+Catei/pt_b4720da2e7aa16a7/im_e8e1cbb4e2354c22,Catei/pt_b4720da2e7aa16a7,1,2,M5,0,0,0.31154999,Toracica Lateral
+Catei/pt_c6be093c4222ce20/im_0dbd341dae03afa5,Catei/pt_c6be093c4222ce20,1,2,M5,0,0,0.00696567,Femur mediolateral
+Catei/pt_c6be093c4222ce20/im_5675ed48dceaccce,Catei/pt_c6be093c4222ce20,1,2,M5,0,0,0.09218037,Ffemur Craniocaudal
+Catei/pt_c7242ad6cba6ffd1/im_0deb9e6ab88de1e3,Catei/pt_c7242ad6cba6ffd1,1,2,M5,0,0,0.01759608,Genunchi mediolateral
+Catei/pt_c7242ad6cba6ffd1/im_3338d3d362ee7f3c,Catei/pt_c7242ad6cba6ffd1,1,2,M5,0,0,0.02108119,Toracica Lateral
+Catei/pt_c7242ad6cba6ffd1/im_b039a6df034e8e41,Catei/pt_c7242ad6cba6ffd1,1,2,M5,0,0,0.02134840,Sold Ventrodorsal
+Catei/pt_c7242ad6cba6ffd1/im_cd1d440ca5db84fd,Catei/pt_c7242ad6cba6ffd1,1,2,M5,0,0,0.10107402,Lombara Ventrodorsal
+Catei/pt_c7242ad6cba6ffd1/im_f57516c07727db5a,Catei/pt_c7242ad6cba6ffd1,1,2,M5,0,0,0.12219337,Lombara Lateral
+Catei/pt_cdbfaac94e7ff73f/im_5097b415bc2c3587,Catei/pt_cdbfaac94e7ff73f,1,2,M5,0,0,0.13831055,Lombara Lateral
+Catei/pt_cdbfaac94e7ff73f/im_5dbac02be6edfa74,Catei/pt_cdbfaac94e7ff73f,1,2,M5,0,0,0.09129612,Lombara Ventrodorsal
+Catei/pt_cf03d3a27129bad8/im_17cc981545b830fc,Catei/pt_cf03d3a27129bad8,1,2,M5,0,0,0.09238237,Lombara Ventrodorsal
+Catei/pt_cf03d3a27129bad8/im_91215736147392b4,Catei/pt_cf03d3a27129bad8,1,2,M5,0,0,0.10098172,Soldul dorsoventral
+Catei/pt_cf03d3a27129bad8/im_ac2deea19d4ab854,Catei/pt_cf03d3a27129bad8,1,2,M5,0,0,0.04543006,Femur mediolateral
+Catei/pt_e59b3e172ef9558c/im_08bb4a11b394391d,Catei/pt_e59b3e172ef9558c,1,2,M5,0,0,0.06838758,Torace Ventrodorsal
+Catei/pt_e59b3e172ef9558c/im_2a5637ab1eecdb73,Catei/pt_e59b3e172ef9558c,1,2,M5,0,0,0.01399997,Um?r
+Catei/pt_e59b3e172ef9558c/im_6e3444bdc70f26b9,Catei/pt_e59b3e172ef9558c,1,2,M5,0,0,0.05401709,Intestinul Dorsoventral
+Catei/pt_e59b3e172ef9558c/im_6fb5226498209ce4,Catei/pt_e59b3e172ef9558c,1,2,M5,0,0,0.05648266,Torace Dorsoventral
+Catei/pt_e59b3e172ef9558c/im_ecc36612900c28eb,Catei/pt_e59b3e172ef9558c,1,2,M5,0,0,0.00784776,Um?r Lateral
+Catei/pt_fdf48417845f731c/im_30b5aa7d1a7196b1,Catei/pt_fdf48417845f731c,1,2,M5,0,0,0.04810205,Lombara Lateral
+Catei/pt_fdf48417845f731c/im_807de890aaac045f,Catei/pt_fdf48417845f731c,1,2,M5,0,0,0.16780053,Lombara Ventrodorsal
+Catei/pt_fdf48417845f731c/im_a4f90871690a33b1,Catei/pt_fdf48417845f731c,1,2,M5,0,0,0.10185214,Lombara Ventrodorsal
+Pisici/pt_0961e528204be8ac/im_66f1f2ce1ee8814d,Pisici/pt_0961e528204be8ac,1,2,M5,1,1,0.97207928,Lateral Thoracic
+Pisici/pt_0961e528204be8ac/im_748d9b8b044665f1,Pisici/pt_0961e528204be8ac,1,2,M5,1,1,0.99874127,Craniocaudal femur
+Pisici/pt_0961e528204be8ac/im_84aab03d78bd919e,Pisici/pt_0961e528204be8ac,1,2,M5,1,1,0.99835098,Ventrodorsal lombar
+Pisici/pt_1b5572643eda8542/im_571ab840e15487f8,Pisici/pt_1b5572643eda8542,1,2,M5,1,1,0.98234540,Torace Lateral
+Pisici/pt_1b5572643eda8542/im_a46d40ea0e526375,Pisici/pt_1b5572643eda8542,1,2,M5,1,1,0.95471787,Torace Ventrodorsal
+Pisici/pt_22573c8f65b6fd03/im_118411a51a1272f7,Pisici/pt_22573c8f65b6fd03,1,2,M5,0,1,0.22459017,Cubito / Radio Mediolateral
+Pisici/pt_22573c8f65b6fd03/im_b388f550260bb19e,Pisici/pt_22573c8f65b6fd03,1,2,M5,0,1,0.49865919,Cot mediolateral
+Pisici/pt_32c7109fa8981d49/im_2e78ff585eeb4a1a,Pisici/pt_32c7109fa8981d49,1,2,M5,1,1,0.96142364,Torace Lateral
+Pisici/pt_32c7109fa8981d49/im_e874569c2b99d934,Pisici/pt_32c7109fa8981d49,1,2,M5,1,1,0.99798900,Torace Ventrodorsal
+Pisici/pt_4518c7e8fe877c04/im_15dcfe8c095a204e,Pisici/pt_4518c7e8fe877c04,1,2,M5,1,1,0.83388168,Art. Carpo Mediopalmar Dorsolateral
+Pisici/pt_4518c7e8fe877c04/im_b3c4f0237b804129,Pisici/pt_4518c7e8fe877c04,1,2,M5,1,1,0.89577872,Art. Mediolateral Carpo
+Pisici/pt_5dbe3e4d463f0b26/im_0fbdaf8222db4d64,Pisici/pt_5dbe3e4d463f0b26,1,2,M5,0,1,0.01044636,Lombara Lateral
+Pisici/pt_5dbe3e4d463f0b26/im_7a922e4b04a4f267,Pisici/pt_5dbe3e4d463f0b26,1,2,M5,0,1,0.05365827,Toracica Ventrodorsal
+Pisici/pt_6514bf59da477881/im_347978cf33b3a88d,Pisici/pt_6514bf59da477881,1,2,M5,1,1,0.99540597,Ventrodorsal lombar
+Pisici/pt_6514bf59da477881/im_956dcc9409ddd93c,Pisici/pt_6514bf59da477881,1,2,M5,1,1,0.87724662,Soldul dorsoventral
+Pisici/pt_6514bf59da477881/im_c3c2f2736384a8e7,Pisici/pt_6514bf59da477881,1,2,M5,1,1,0.98550522,Lateralele lombare
+Pisici/pt_8384d962ba6fb190/im_1330f588b32a64a0,Pisici/pt_8384d962ba6fb190,1,2,M5,1,1,0.99725169,Ventrodorsal lombar
+Pisici/pt_8384d962ba6fb190/im_d9acc037388c02c7,Pisici/pt_8384d962ba6fb190,1,2,M5,1,1,0.98016584,Soldul lateral
+Pisici/pt_8384d962ba6fb190/im_eed16f794e4cb235,Pisici/pt_8384d962ba6fb190,1,2,M5,1,1,0.89851093,Sold Ventrodorsal
+Pisici/pt_883222fcd92ae7f9/im_0d0c0241f3838b01,Pisici/pt_883222fcd92ae7f9,1,2,M5,1,1,0.99916708,Craniocaudal femur
+Pisici/pt_883222fcd92ae7f9/im_166e3bb4053d23c3,Pisici/pt_883222fcd92ae7f9,1,2,M5,1,1,0.94265926,Lateralele lombare
+Pisici/pt_883222fcd92ae7f9/im_a106f8dfdd959f0a,Pisici/pt_883222fcd92ae7f9,1,2,M5,1,1,0.97519028,Genunchi mediolateral
+Pisici/pt_883222fcd92ae7f9/im_c0dbf38c41045f8d,Pisici/pt_883222fcd92ae7f9,1,2,M5,1,1,0.98939657,Femurul mediolateral
+Pisici/pt_8c912b3b38bd7d58/im_08a3cd6326cd0735,Pisici/pt_8c912b3b38bd7d58,1,2,M5,1,1,0.99638093,Ventrodorsal lombar
+Pisici/pt_8c912b3b38bd7d58/im_988cf41f66b53d29,Pisici/pt_8c912b3b38bd7d58,1,2,M5,1,1,0.98584211,Lateralele lombare
+Pisici/pt_8d876b98e24bedaf/im_47a6ddfaf1de8169,Pisici/pt_8d876b98e24bedaf,1,2,M5,0,1,0.18663749,Cot Craniocaudal
+Pisici/pt_8d876b98e24bedaf/im_7e0cf23206441a78,Pisici/pt_8d876b98e24bedaf,1,2,M5,0,1,0.10995273,Cot mediolateral
+Pisici/pt_8d876b98e24bedaf/im_b97737ac61075592,Pisici/pt_8d876b98e24bedaf,1,2,M5,0,1,0.04034285,Cot Craniocaudal
+Pisici/pt_8d876b98e24bedaf/im_cf7f927c97ffec32,Pisici/pt_8d876b98e24bedaf,1,2,M5,0,1,0.11997446,Cot Craniocaudal
+Pisici/pt_947df1426119d3b7/im_3f20a1773df47b74,Pisici/pt_947df1426119d3b7,1,2,M5,1,1,0.88591230,Torace Lateral
+Pisici/pt_947df1426119d3b7/im_7358c67aff997e0f,Pisici/pt_947df1426119d3b7,1,2,M5,1,1,0.83008134,Torace Ventrodorsal
+Pisici/pt_947df1426119d3b7/im_9493498eb0e84bae,Pisici/pt_947df1426119d3b7,1,2,M5,1,1,0.71046233,Torace Dorsoventral
+Pisici/pt_b428fcab4506de5c/im_5841a011a0261cb6,Pisici/pt_b428fcab4506de5c,1,2,M5,1,1,0.81584805,Torace Lateral
+Pisici/pt_c659513f589f1f68/im_08b7883b5206032d,Pisici/pt_c659513f589f1f68,1,2,M5,1,1,0.81986928,Laterolateralul cervical
+Pisici/pt_c659513f589f1f68/im_423ebcf2db91e02e,Pisici/pt_c659513f589f1f68,1,2,M5,1,1,0.81641960,Torace Dorsoventral
+Pisici/pt_c659513f589f1f68/im_d653ae47b5a37333,Pisici/pt_c659513f589f1f68,1,2,M5,1,1,0.90608507,Lateralele lombare
+Pisici/pt_c659513f589f1f68/im_f0d1817b3f27c539,Pisici/pt_c659513f589f1f68,1,2,M5,1,1,0.92445552,bronchography
+Pisici/pt_c8ca5f6624b66a33/im_f32ddbcd7e67dc76,Pisici/pt_c8ca5f6624b66a33,1,2,M5,1,1,0.67155457,Soldul dorsoventral
+Pisici/pt_d5e92abc928c55c8/im_c3a008b6b37db6bb,Pisici/pt_d5e92abc928c55c8,1,2,M5,1,1,0.65569025,Torace Lateral
+Pisici/pt_d5e92abc928c55c8/im_c56929b55a1ced19,Pisici/pt_d5e92abc928c55c8,1,2,M5,1,1,0.90709949,Torace Ventrodorsal
+Pisici/pt_e233b07306c2aa75/im_eb92d57aeac47d1b,Pisici/pt_e233b07306c2aa75,1,2,M5,1,1,0.89584929,Ventrodorsal toracic
+Pisici/pt_e233b07306c2aa75/im_ff16e6faead7c845,Pisici/pt_e233b07306c2aa75,1,2,M5,1,1,0.89356118,Abdomen Lateral Gestational
+Pisici/pt_eebc9213ac5b199c/im_0f53b4091855a613,Pisici/pt_eebc9213ac5b199c,1,2,M5,1,1,0.92787957,Torace Lateral
+Pisici/pt_eebc9213ac5b199c/im_297a2233e82f322c,Pisici/pt_eebc9213ac5b199c,1,2,M5,1,1,0.97503996,Um?r mediolateral
+Pisici/pt_eebc9213ac5b199c/im_6544d378998d0deb,Pisici/pt_eebc9213ac5b199c,1,2,M5,1,1,0.99232346,Torace Lateral
+Pisici/pt_eebc9213ac5b199c/im_f5600845834d5678,Pisici/pt_eebc9213ac5b199c,1,2,M5,1,1,0.98401165,Torace Ventrodorsal
+Pisici/pt_fe2b70a4581bf227/im_366a0125d475abb8,Pisici/pt_fe2b70a4581bf227,1,2,M5,1,1,0.94913769,Other
+Pisici/pt_fe2b70a4581bf227/im_b0d0ec41f71cd59a,Pisici/pt_fe2b70a4581bf227,1,2,M5,1,1,0.86931252,Abdomen Lateral
+Pisici/pt_fe2b70a4581bf227/im_fb9e3ec6a9659c27,Pisici/pt_fe2b70a4581bf227,1,2,M5,1,1,0.34792846,Abdomen Ventrodorsal
+Catei/pt_0f8bf1bf29a844a7/im_ab27d18bfe087128,Catei/pt_0f8bf1bf29a844a7,1,3,M5,0,0,0.40803951,Cubito / Radio Mediolateral
+Catei/pt_0f8bf1bf29a844a7/im_d83502390bbe63de,Catei/pt_0f8bf1bf29a844a7,1,3,M5,0,0,0.03877693,Cubito /  Radio Craneocaudal
+Catei/pt_288600a15c20e2fc/im_1384264772366b67,Catei/pt_288600a15c20e2fc,1,3,M5,0,0,0.15760916,Cot mediolateral
+Catei/pt_288600a15c20e2fc/im_68ae170fb7b07f65,Catei/pt_288600a15c20e2fc,1,3,M5,0,0,0.13994266,Cot mediolateral
+Catei/pt_288600a15c20e2fc/im_6fc8b70bf7e0a1b2,Catei/pt_288600a15c20e2fc,1,3,M5,0,0,0.12145962,Cot mediolateral
+Catei/pt_4395830215ce29ac/im_21cebaa704accb00,Catei/pt_4395830215ce29ac,1,3,M5,0,0,0.09199370,Lombara Lateral
+Catei/pt_4395830215ce29ac/im_2d186144b2df4bed,Catei/pt_4395830215ce29ac,1,3,M5,0,0,0.03637560,Genunchi mediolateral
+Catei/pt_4395830215ce29ac/im_415eb38e535afe40,Catei/pt_4395830215ce29ac,1,3,M5,0,0,0.01540926,Lombara Lateral
+Catei/pt_4395830215ce29ac/im_4df5f14ccf8e8e01,Catei/pt_4395830215ce29ac,1,3,M5,0,0,0.07445696,Genunchi Craniocaudal
+Catei/pt_4395830215ce29ac/im_5063616a562c1f52,Catei/pt_4395830215ce29ac,1,3,M5,0,0,0.03624699,Cervicala Ventrodorsal
+Catei/pt_4395830215ce29ac/im_572d20476bb150e4,Catei/pt_4395830215ce29ac,1,3,M5,0,0,0.02280011,Toracica Lateral
+Catei/pt_4395830215ce29ac/im_58dd24e277e693cf,Catei/pt_4395830215ce29ac,1,3,M5,0,0,0.18439621,Toracica Ventrodorsal
+Catei/pt_4395830215ce29ac/im_d074311c2dd62012,Catei/pt_4395830215ce29ac,1,3,M5,0,0,0.06840086,Genunchi Craniocaudal
+Catei/pt_4395830215ce29ac/im_db8d252c222ef41d,Catei/pt_4395830215ce29ac,1,3,M5,0,0,0.04530959,Genunchi mediolateral
+Catei/pt_4d1cf955de7390c5/im_701878aabfa0e2fd,Catei/pt_4d1cf955de7390c5,1,3,M5,0,0,0.17255861,Coada
+Catei/pt_4d1cf955de7390c5/im_a7ffb75246e32316,Catei/pt_4d1cf955de7390c5,1,3,M5,0,0,0.06558555,Lombara Lateral
+Catei/pt_4d1cf955de7390c5/im_b6f968198b794ad9,Catei/pt_4d1cf955de7390c5,1,3,M5,0,0,0.20155415,Lombara Ventrodorsal
+Catei/pt_51022ed4525fd8db/im_1c8cb4dd83ac7a7b,Catei/pt_51022ed4525fd8db,1,3,M5,0,0,0.04611534,Lombara Lateral
+Catei/pt_51022ed4525fd8db/im_29e8c87300f5d7bd,Catei/pt_51022ed4525fd8db,1,3,M5,0,0,0.00902807,Toracica Ventrodorsal
+Catei/pt_51022ed4525fd8db/im_37b24b862017368f,Catei/pt_51022ed4525fd8db,1,3,M5,0,0,0.01656412,Cervicala Ventrodorsal
+Catei/pt_51022ed4525fd8db/im_555a7f496a8f3ab3,Catei/pt_51022ed4525fd8db,1,3,M5,0,0,0.01482544,Sold Ventrodorsal
+Catei/pt_51022ed4525fd8db/im_cdcc9a5ee94faace,Catei/pt_51022ed4525fd8db,1,3,M5,0,0,0.02970559,Lombara Ventrodorsal
+Catei/pt_51022ed4525fd8db/im_f1d23734398e2d95,Catei/pt_51022ed4525fd8db,1,3,M5,0,0,0.05530098,Lombara Ventrodorsal
+Catei/pt_562b485863520ea6/im_625ff6e742050690,Catei/pt_562b485863520ea6,1,3,M5,1,0,0.95430315,Lab? Dorsopalmar
+Catei/pt_562b485863520ea6/im_9e1b8f6c8242b24f,Catei/pt_562b485863520ea6,1,3,M5,1,0,0.98215008,Genunchi mediolateral
+Catei/pt_562b485863520ea6/im_e6f0ff6fa074a27c,Catei/pt_562b485863520ea6,1,3,M5,1,0,0.92837727,Laba Mediolateral
+Catei/pt_562b485863520ea6/im_f7186127f34aecec,Catei/pt_562b485863520ea6,1,3,M5,1,0,0.97935605,Piciorul mediolateral
+Catei/pt_5ce4effd87dc64c2/im_a175cba6a4748ba3,Catei/pt_5ce4effd87dc64c2,1,3,M5,0,0,0.37700307,Cubito / Radio Mediolateral
+Catei/pt_5ce4effd87dc64c2/im_d84c2ab7f3f5c260,Catei/pt_5ce4effd87dc64c2,1,3,M5,0,0,0.78082448,Cubito /  Radio Craneocaudal
+Catei/pt_6b7736e914063b76/im_0842f3fe3c446b8a,Catei/pt_6b7736e914063b76,1,3,M5,0,0,0.17146632,Humero mediolateral
+Catei/pt_702db1c1f0c4690c/im_1b5b6e98b053815b,Catei/pt_702db1c1f0c4690c,1,3,M5,0,0,0.02226485,Cot mediolateral
+Catei/pt_702db1c1f0c4690c/im_4be141d1a3016be0,Catei/pt_702db1c1f0c4690c,1,3,M5,0,0,0.12236093,Cot mediolateral
+Catei/pt_702db1c1f0c4690c/im_9843170a184745f7,Catei/pt_702db1c1f0c4690c,1,3,M5,0,0,0.03713036,Cubito /  Radio Craneocaudal
+Catei/pt_702db1c1f0c4690c/im_f15b84b882aa7765,Catei/pt_702db1c1f0c4690c,1,3,M5,0,0,0.13085352,Cot mediolateral
+Catei/pt_702db1c1f0c4690c/im_f67879efcb4c4723,Catei/pt_702db1c1f0c4690c,1,3,M5,0,0,0.03343789,Humero mediolateral
+Catei/pt_702db1c1f0c4690c/im_fc60ae30ae0da768,Catei/pt_702db1c1f0c4690c,1,3,M5,0,0,0.09005590,Humero caudocranial
+Catei/pt_8bcfd9a8fae4486b/im_8a567ac0b4b2a62c,Catei/pt_8bcfd9a8fae4486b,1,3,M5,0,0,0.08062497,Lombara Ventrodorsal
+Catei/pt_8bcfd9a8fae4486b/im_91ad35504bc9289e,Catei/pt_8bcfd9a8fae4486b,1,3,M5,0,0,0.09152460,Femur mediolateral
+Catei/pt_8bcfd9a8fae4486b/im_a792c944d4761cbb,Catei/pt_8bcfd9a8fae4486b,1,3,M5,0,0,0.04480620,Lombara Ventrodorsal
+Catei/pt_8bcfd9a8fae4486b/im_c6f4853bd1aad8d9,Catei/pt_8bcfd9a8fae4486b,1,3,M5,0,0,0.05427934,Lombara Lateral
+Catei/pt_a3b5d977e279a47d/im_358d62748509a708,Catei/pt_a3b5d977e279a47d,1,3,M5,0,0,0.05398075,Lombara Ventrodorsal
+Catei/pt_a3b5d977e279a47d/im_ed5d4c3189fc6c53,Catei/pt_a3b5d977e279a47d,1,3,M5,0,0,0.19737586,Lombara Lateral
+Catei/pt_a6febeb3609d6a97/im_1993d59a89e4df14,Catei/pt_a6febeb3609d6a97,1,3,M5,0,0,0.04417963,Lombara Lateral
+Catei/pt_a6febeb3609d6a97/im_5e6b158d25d23c60,Catei/pt_a6febeb3609d6a97,1,3,M5,0,0,0.09632961,Other
+Catei/pt_a6febeb3609d6a97/im_94559025607fd4df,Catei/pt_a6febeb3609d6a97,1,3,M5,0,0,0.08120466,Soldul dorsoventral
+Catei/pt_a6febeb3609d6a97/im_a6d350df7815fdfe,Catei/pt_a6febeb3609d6a97,1,3,M5,0,0,0.03902573,Sold Ventrodorsal
+Catei/pt_a6febeb3609d6a97/im_a903fb3c978f0e8b,Catei/pt_a6febeb3609d6a97,1,3,M5,0,0,0.04328062,Lombara Ventrodorsal
+Catei/pt_a6febeb3609d6a97/im_de26d520c90a551a,Catei/pt_a6febeb3609d6a97,1,3,M5,0,0,0.10176511,Other
+Catei/pt_b2cf2a1b549839af/im_06cdce5bb1260f2d,Catei/pt_b2cf2a1b549839af,1,3,M5,0,0,0.27817345,Torace Lateral
+Catei/pt_b2cf2a1b549839af/im_3ca004eb661d671f,Catei/pt_b2cf2a1b549839af,1,3,M5,0,0,0.05354106,Torace Dorsoventral
+Catei/pt_b2cf2a1b549839af/im_4965eea32bd88a92,Catei/pt_b2cf2a1b549839af,1,3,M5,0,0,0.10992648,Torace Lateral
+Catei/pt_b396db2727ce3773/im_21be083acb04eacb,Catei/pt_b396db2727ce3773,1,3,M5,0,0,0.02865399,Lombara Ventrodorsal
+Catei/pt_b396db2727ce3773/im_f50f6dde6a595a89,Catei/pt_b396db2727ce3773,1,3,M5,0,0,0.03274620,Toracica Lateral
+Catei/pt_caca20db88fba3b7/im_4b1b1ee05057045a,Catei/pt_caca20db88fba3b7,1,3,M5,0,0,0.06145348,Sold Ventrodorsal
+Catei/pt_caca20db88fba3b7/im_527021ed5c1298f6,Catei/pt_caca20db88fba3b7,1,3,M5,0,0,0.03405545,Humero mediolateral
+Catei/pt_caca20db88fba3b7/im_9bb271c2992e4566,Catei/pt_caca20db88fba3b7,1,3,M5,0,0,0.02447384,Sold Ventrodorsal
+Catei/pt_caca20db88fba3b7/im_eb6109c287151412,Catei/pt_caca20db88fba3b7,1,3,M5,0,0,0.35383946,Craniu Lateral
+Catei/pt_ce296a370bd906d0/im_91f266ae1833f224,Catei/pt_ce296a370bd906d0,1,3,M5,0,0,0.12956591,Cot mediolateral
+Catei/pt_ce296a370bd906d0/im_dd3388a24d186412,Catei/pt_ce296a370bd906d0,1,3,M5,0,0,0.05050083,Cot Craniocaudal
+Catei/pt_ce296a370bd906d0/im_f868d90bba2bc689,Catei/pt_ce296a370bd906d0,1,3,M5,0,0,0.15149902,Cot Craniocaudal
+Catei/pt_d34c15a865b2a7dd/im_280f656bf163096e,Catei/pt_d34c15a865b2a7dd,1,3,M5,0,0,0.12023593,Lombara Ventrodorsal
+Catei/pt_d34c15a865b2a7dd/im_3aa9860c8439ca27,Catei/pt_d34c15a865b2a7dd,1,3,M5,0,0,0.57333767,Ffemur Craniocaudal
+Catei/pt_d34c15a865b2a7dd/im_4098368fb04d9a35,Catei/pt_d34c15a865b2a7dd,1,3,M5,0,0,0.19633549,Genunchi mediolateral
+Catei/pt_d34c15a865b2a7dd/im_66613ef80a1e6ec1,Catei/pt_d34c15a865b2a7dd,1,3,M5,0,0,0.02835136,Lombara Ventrodorsal
+Catei/pt_d34c15a865b2a7dd/im_76a6e0aa4cbce239,Catei/pt_d34c15a865b2a7dd,1,3,M5,0,0,0.12737115,Femur mediolateral
+Catei/pt_d34c15a865b2a7dd/im_7de9d588b107346f,Catei/pt_d34c15a865b2a7dd,1,3,M5,0,0,0.10290049,Tibia / Perone Mediolateral
+Catei/pt_e09fb0467d1527ac/im_10b4e768ada59d6d,Catei/pt_e09fb0467d1527ac,1,3,M5,0,0,0.01849613,Toracica Ventrodorsal
+Catei/pt_e09fb0467d1527ac/im_8bfca97b44efc2f0,Catei/pt_e09fb0467d1527ac,1,3,M5,0,0,0.04000123,Torace Lateral
+Catei/pt_e09fb0467d1527ac/im_e60d17634c6d185c,Catei/pt_e09fb0467d1527ac,1,3,M5,0,0,0.11066906,Toracica Lateral
+Catei/pt_e10d25fed483654e/im_31bfe58d6ab4e4a1,Catei/pt_e10d25fed483654e,1,3,M5,0,0,0.08979925,Lombara Ventrodorsal
+Catei/pt_e10d25fed483654e/im_f4ff85ebfee35cf8,Catei/pt_e10d25fed483654e,1,3,M5,0,0,0.03127122,Lombara Ventrodorsal
+Catei/pt_fa5bce8027e3a151/im_064a808ddbab9b35,Catei/pt_fa5bce8027e3a151,1,3,M5,0,0,0.10208377,Toracica Lateral
+Catei/pt_fa5bce8027e3a151/im_10a151548cfc846f,Catei/pt_fa5bce8027e3a151,1,3,M5,0,0,0.03783343,Cervicala Ventrodorsal
+Pisici/pt_02a8ab06368b5a10/im_662db107cf101344,Pisici/pt_02a8ab06368b5a10,1,3,M5,1,1,0.46496978,Abdomen Ventrodorsal
+Pisici/pt_02a8ab06368b5a10/im_9f564d5c26fffc54,Pisici/pt_02a8ab06368b5a10,1,3,M5,1,1,0.92664826,Abdomen Lateral
+Pisici/pt_25f61c8f4f412f5b/im_49dddd6c5c371bcc,Pisici/pt_25f61c8f4f412f5b,1,3,M5,1,1,0.87573594,Lateralele lombare
+Pisici/pt_25f61c8f4f412f5b/im_7b5fb2b37c5c1adf,Pisici/pt_25f61c8f4f412f5b,1,3,M5,1,1,0.94696045,Ventrodorsal lombar
+Pisici/pt_25f61c8f4f412f5b/im_8fc55a7ae3b6b943,Pisici/pt_25f61c8f4f412f5b,1,3,M5,1,1,0.56129223,Ventrodorsal toracic
+Pisici/pt_44b8478293aed1f9/im_296f4728549d1d2f,Pisici/pt_44b8478293aed1f9,1,3,M5,1,1,0.93941724,Ventrodorsal lombar
+Pisici/pt_44b8478293aed1f9/im_578de5798542af49,Pisici/pt_44b8478293aed1f9,1,3,M5,1,1,0.53219485,Soldul dorsoventral
+Pisici/pt_44b8478293aed1f9/im_d77239a96624c462,Pisici/pt_44b8478293aed1f9,1,3,M5,1,1,0.98555738,Lateralele lombare
+Pisici/pt_5f6e82856d10ffc3/im_0feaa4cfa7987b5a,Pisici/pt_5f6e82856d10ffc3,1,3,M5,1,1,0.87208545,Torace Lateral
+Pisici/pt_5f6e82856d10ffc3/im_9385732ccc60e371,Pisici/pt_5f6e82856d10ffc3,1,3,M5,1,1,0.95557880,Torace Lateral
+Pisici/pt_5f6e82856d10ffc3/im_b0f1ba0afd1db23a,Pisici/pt_5f6e82856d10ffc3,1,3,M5,1,1,0.77048457,Torace Dorsoventral
+Pisici/pt_6fe484d9ce05887b/im_0b2a54c9f12393dc,Pisici/pt_6fe484d9ce05887b,1,3,M5,1,1,0.89309752,Cubito / Radio Craneocaudal
+Pisici/pt_6fe484d9ce05887b/im_6ece76e7b0e7696f,Pisici/pt_6fe484d9ce05887b,1,3,M5,1,1,0.92865527,Cubito / Radio Mediolateral
+Pisici/pt_6fedd1a8baa91698/im_2e0c5298608c1253,Pisici/pt_6fedd1a8baa91698,1,3,M5,1,1,0.93903345,Abdomen Lateral Gestational
+Pisici/pt_6fedd1a8baa91698/im_525c933957b1ef24,Pisici/pt_6fedd1a8baa91698,1,3,M5,1,1,0.97702724,Abdomen Ventrodorsal
+Pisici/pt_6fedd1a8baa91698/im_f1cbab901ffb2dd1,Pisici/pt_6fedd1a8baa91698,1,3,M5,1,1,0.98561060,Abdomen Lateral
+Pisici/pt_8ee5f19c7e7fe049/im_1b5e15b6acb4f72b,Pisici/pt_8ee5f19c7e7fe049,1,3,M5,1,1,0.94790721,Craniocaudal femur
+Pisici/pt_8ee5f19c7e7fe049/im_2a17abde5ae08b24,Pisici/pt_8ee5f19c7e7fe049,1,3,M5,1,1,0.89123845,Genunchi tangen?ial
+Pisici/pt_8ee5f19c7e7fe049/im_d98f7ab5c445d8eb,Pisici/pt_8ee5f19c7e7fe049,1,3,M5,1,1,0.83135265,Genunchi mediolateral
+Pisici/pt_964c7c2dfe845097/im_3ca4f44a4dcbf67c,Pisici/pt_964c7c2dfe845097,1,3,M5,1,1,0.91907716,Ventrodorsal toracic
+Pisici/pt_964c7c2dfe845097/im_b19eb7e9509cb33f,Pisici/pt_964c7c2dfe845097,1,3,M5,1,1,0.98168725,Lateral Thoracic
+Pisici/pt_964c7c2dfe845097/im_ccdadbfac1f1237a,Pisici/pt_964c7c2dfe845097,1,3,M5,1,1,0.93046415,Lateralele lombare
+Pisici/pt_9c0ea90b146f81d6/im_7df27da67c7a5413,Pisici/pt_9c0ea90b146f81d6,1,3,M5,1,1,0.78825098,Cot Craniocaudala
+Pisici/pt_9efed2d8a55d359a/im_6aa4ac2969803f19,Pisici/pt_9efed2d8a55d359a,1,3,M5,0,1,0.36179560,Lombara Ventrodorsal
+Pisici/pt_9efed2d8a55d359a/im_83f8aa40f6a56387,Pisici/pt_9efed2d8a55d359a,1,3,M5,0,1,0.12178872,Coada
+Pisici/pt_9efed2d8a55d359a/im_b4bbb3bc7f502dc6,Pisici/pt_9efed2d8a55d359a,1,3,M5,0,1,0.12511386,Toracica Ventrodorsal
+Pisici/pt_9efed2d8a55d359a/im_c8af1c83eea74985,Pisici/pt_9efed2d8a55d359a,1,3,M5,0,1,0.08658642,Soldul dorsoventral
+Pisici/pt_b5840a997359cd49/im_576f7028fbef5557,Pisici/pt_b5840a997359cd49,1,3,M5,1,1,0.78510380,Ventrodorsal toracic
+Pisici/pt_b5840a997359cd49/im_676dc8b8c30f89a8,Pisici/pt_b5840a997359cd49,1,3,M5,1,1,0.68582863,Lateralele lombare
+Pisici/pt_b5840a997359cd49/im_a2bbcd3c55506fe4,Pisici/pt_b5840a997359cd49,1,3,M5,1,1,0.77323151,Lateral Thoracic
+Pisici/pt_b5840a997359cd49/im_d20c47f6e18b8259,Pisici/pt_b5840a997359cd49,1,3,M5,1,1,0.96131957,Soldul lateral
+Pisici/pt_bb2df144a45f0993/im_4cbe723d9d0ba206,Pisici/pt_bb2df144a45f0993,1,3,M5,0,1,0.17303789,Soldul dorsoventral
+Pisici/pt_bb2df144a45f0993/im_92a9c27e71ccb8f2,Pisici/pt_bb2df144a45f0993,1,3,M5,0,1,0.38622260,Sold Lateral
+Pisici/pt_bf14f63482cfc9fb/im_012025913bb95397,Pisici/pt_bf14f63482cfc9fb,1,3,M5,1,1,0.54865468,Femurul mediolateral
+Pisici/pt_bf14f63482cfc9fb/im_3906568db3fa94b7,Pisici/pt_bf14f63482cfc9fb,1,3,M5,1,1,0.96307981,Craniocaudal femur
+Pisici/pt_bf14f63482cfc9fb/im_6c9b39b902b2cbe0,Pisici/pt_bf14f63482cfc9fb,1,3,M5,1,1,0.96445400,Craniocaudal femur
+Pisici/pt_bf53cf5ddce097c6/im_60d608759da9b9c2,Pisici/pt_bf53cf5ddce097c6,1,3,M5,1,1,0.14927877,Torace Dorsoventral
+Pisici/pt_bf53cf5ddce097c6/im_bd7fe51762226e54,Pisici/pt_bf53cf5ddce097c6,1,3,M5,1,1,0.74971825,StomacLateral
+Pisici/pt_bf53cf5ddce097c6/im_dcc0fd849021d85f,Pisici/pt_bf53cf5ddce097c6,1,3,M5,1,1,0.87569416,Torace Lateral
+Pisici/pt_c6e7ffedc2109b28/im_135e02b01c74d4d5,Pisici/pt_c6e7ffedc2109b28,1,3,M5,1,1,0.67294514,Femurul mediolateral
+Pisici/pt_c6e7ffedc2109b28/im_e38787c05c74e308,Pisici/pt_c6e7ffedc2109b28,1,3,M5,1,1,0.95015544,Craniocaudal femur
+Pisici/pt_d7b05ad772cd55a8/im_483328bb5ec2d666,Pisici/pt_d7b05ad772cd55a8,1,3,M5,1,1,0.71887136,Sold Ventrodorsal
+Pisici/pt_d7b05ad772cd55a8/im_be83a93af206d743,Pisici/pt_d7b05ad772cd55a8,1,3,M5,1,1,0.95331609,Ventrodorsal lombar
+Pisici/pt_e49c7d32c08b8427/im_8979c152f026cbba,Pisici/pt_e49c7d32c08b8427,1,3,M5,1,1,0.92832369,Um?r mediolateral
+Pisici/pt_e49c7d32c08b8427/im_9ed10eeddbf0282e,Pisici/pt_e49c7d32c08b8427,1,3,M5,1,1,0.87484348,Humero mediolateral
+Catei/pt_27579af7a4724ad6/im_38ae3c90627e1978,Catei/pt_27579af7a4724ad6,1,4,M5,0,0,0.03276862,Tibia / Perone Mediolateral
+Catei/pt_27579af7a4724ad6/im_b58557d1cb7fc8cb,Catei/pt_27579af7a4724ad6,1,4,M5,0,0,0.14998730,Ffemur Craniocaudal
+Catei/pt_3053c457a8e202b5/im_4af76ab093a4f33c,Catei/pt_3053c457a8e202b5,1,4,M5,1,0,0.93434089,Abdomen Lateral
+Catei/pt_3053c457a8e202b5/im_94ea95b645f54e44,Catei/pt_3053c457a8e202b5,1,4,M5,1,0,0.97172183,Other
+Catei/pt_42442bdef7b8083c/im_3c25e1841f50ab64,Catei/pt_42442bdef7b8083c,1,4,M5,0,0,0.06207960,Other
+Catei/pt_42442bdef7b8083c/im_5fc2ec810556eff2,Catei/pt_42442bdef7b8083c,1,4,M5,0,0,0.03260200,Toracica Ventrodorsal
+Catei/pt_42442bdef7b8083c/im_9d406ddaf58be2a1,Catei/pt_42442bdef7b8083c,1,4,M5,0,0,0.02201150,Lombara Ventrodorsal
+Catei/pt_42442bdef7b8083c/im_9f6281431df2254b,Catei/pt_42442bdef7b8083c,1,4,M5,0,0,0.05456479,Other
+Catei/pt_42442bdef7b8083c/im_ea0026c4f742c569,Catei/pt_42442bdef7b8083c,1,4,M5,0,0,0.06746295,Lombara Lateral
+Catei/pt_46087adcdd995eda/im_4ab5c514c5c268b2,Catei/pt_46087adcdd995eda,1,4,M5,0,0,0.11884242,Lombara Lateral
+Catei/pt_46087adcdd995eda/im_4dc90fa1ad327926,Catei/pt_46087adcdd995eda,1,4,M5,0,0,0.05928998,Torace Lateral
+Catei/pt_46087adcdd995eda/im_5e94f01713ef2e72,Catei/pt_46087adcdd995eda,1,4,M5,0,0,0.11868373,Toracica Ventrodorsal
+Catei/pt_46087adcdd995eda/im_b97c1b68addc6e4e,Catei/pt_46087adcdd995eda,1,4,M5,0,0,0.12534244,Um?r Lateral
+Catei/pt_46087adcdd995eda/im_f53d2a88a2706608,Catei/pt_46087adcdd995eda,1,4,M5,0,0,0.04387993,Lombara Ventrodorsal
+Catei/pt_476d604d390905da/im_1a3851344e51eae0,Catei/pt_476d604d390905da,1,4,M5,0,0,0.12572123,Cot Craniocaudal
+Catei/pt_476d604d390905da/im_4e4e6ce68afcb066,Catei/pt_476d604d390905da,1,4,M5,0,0,0.10675033,Humero caudocranial
+Catei/pt_476d604d390905da/im_ab91372ecf61c37a,Catei/pt_476d604d390905da,1,4,M5,0,0,0.12417024,Cot mediolateral
+Catei/pt_4eb6321daf2bde89/im_58d3eeccfb908329,Catei/pt_4eb6321daf2bde89,1,4,M5,0,0,0.12023602,Cot Craniocaudal
+Catei/pt_4eb6321daf2bde89/im_af40833382287352,Catei/pt_4eb6321daf2bde89,1,4,M5,0,0,0.31302443,Cot Craniocaudal
+Catei/pt_4eb6321daf2bde89/im_de407a85b9168942,Catei/pt_4eb6321daf2bde89,1,4,M5,0,0,0.40497279,Cot mediolateral
+Catei/pt_5067f16521b5df7b/im_35a509171888ec33,Catei/pt_5067f16521b5df7b,1,4,M5,0,0,0.93950796,Sold Ventrodorsal
+Catei/pt_5067f16521b5df7b/im_4ba12f959ec7f072,Catei/pt_5067f16521b5df7b,1,4,M5,0,0,0.29237330,Femur mediolateral
+Catei/pt_5067f16521b5df7b/im_747e6fe29f5e7d49,Catei/pt_5067f16521b5df7b,1,4,M5,0,0,0.19325772,Humero mediolateral
+Catei/pt_5067f16521b5df7b/im_a9ac9ab82b6f818d,Catei/pt_5067f16521b5df7b,1,4,M5,0,0,0.05702782,Torace Ventrodorsal
+Catei/pt_56a759ce5b99d8bf/im_54f610a3076002ec,Catei/pt_56a759ce5b99d8bf,1,4,M5,0,0,0.18057902,Genunchi mediolateral
+Catei/pt_56a759ce5b99d8bf/im_809e4cf399d99bda,Catei/pt_56a759ce5b99d8bf,1,4,M5,0,0,0.10618126,Ffemur Craniocaudal
+Catei/pt_56a759ce5b99d8bf/im_83deeb861052e4d9,Catei/pt_56a759ce5b99d8bf,1,4,M5,0,0,0.12385795,Genunchi mediolateral
+Catei/pt_56a759ce5b99d8bf/im_c81d2a71253702ec,Catei/pt_56a759ce5b99d8bf,1,4,M5,0,0,0.03361153,Genunchi mediolateral
+Catei/pt_56a759ce5b99d8bf/im_ebf682003d0b10d9,Catei/pt_56a759ce5b99d8bf,1,4,M5,0,0,0.13742170,Genunchi mediolateral
+Catei/pt_56a759ce5b99d8bf/im_f06e526f0f828453,Catei/pt_56a759ce5b99d8bf,1,4,M5,0,0,0.03179370,Lombara Ventrodorsal
+Catei/pt_58ed4cd78abe896d/im_41d88355f652829e,Catei/pt_58ed4cd78abe896d,1,4,M5,0,0,0.09674600,Abdomen Ventrodorsal
+Catei/pt_58ed4cd78abe896d/im_74a7e62bc42ec908,Catei/pt_58ed4cd78abe896d,1,4,M5,0,0,0.08131550,Other
+Catei/pt_58ed4cd78abe896d/im_c8e14ccb026b7477,Catei/pt_58ed4cd78abe896d,1,4,M5,0,0,0.13864967,Abdomen Lateral
+Catei/pt_6b636f435bbfc4a2/im_79ce0df28b6484f7,Catei/pt_6b636f435bbfc4a2,1,4,M5,0,0,0.05912348,Lombara Ventrodorsal
+Catei/pt_6b636f435bbfc4a2/im_7ac11d2908113a5d,Catei/pt_6b636f435bbfc4a2,1,4,M5,0,0,0.03704118,Sold Lateral
+Catei/pt_6b636f435bbfc4a2/im_b213355c4e817b24,Catei/pt_6b636f435bbfc4a2,1,4,M5,0,0,0.17408085,Other
+Catei/pt_6b636f435bbfc4a2/im_fa92036735c73f86,Catei/pt_6b636f435bbfc4a2,1,4,M5,0,0,0.03031437,Lombara Lateral
+Catei/pt_75440c0a5e0b383c/im_63a484f271e67c2e,Catei/pt_75440c0a5e0b383c,1,4,M5,0,0,0.13366994,Lombara Lateral
+Catei/pt_75440c0a5e0b383c/im_8d700de7440a4f8b,Catei/pt_75440c0a5e0b383c,1,4,M5,0,0,0.03504685,Lombara Ventrodorsal
+Catei/pt_75440c0a5e0b383c/im_b6b9e0d58267679c,Catei/pt_75440c0a5e0b383c,1,4,M5,0,0,0.03313737,Lombara Ventrodorsal
+Catei/pt_7f0e4301f0e5e90e/im_31a82b786b9804b9,Catei/pt_7f0e4301f0e5e90e,1,4,M5,0,0,0.13227536,Lombara Ventrodorsal
+Catei/pt_7f0e4301f0e5e90e/im_b411e05efe4569ea,Catei/pt_7f0e4301f0e5e90e,1,4,M5,0,0,0.07675333,Tibia / Perone Mediolateral
+Catei/pt_7f5b7fc52bf43cf7/im_bb82a40e13b0412c,Catei/pt_7f5b7fc52bf43cf7,1,4,M5,0,0,0.05456136,Torace Ventrodorsal
+Catei/pt_7f5b7fc52bf43cf7/im_dd681ee2230d0146,Catei/pt_7f5b7fc52bf43cf7,1,4,M5,0,0,0.06955453,Torace Lateral
+Catei/pt_7f5b7fc52bf43cf7/im_df99a947a802963e,Catei/pt_7f5b7fc52bf43cf7,1,4,M5,0,0,0.05315946,Torace Lateral
+Catei/pt_a2872af179c60fae/im_3d8fa2073869d545,Catei/pt_a2872af179c60fae,1,4,M5,0,0,0.04513114,Lombara Ventrodorsal
+Catei/pt_a2872af179c60fae/im_719904e80bc9cb4f,Catei/pt_a2872af179c60fae,1,4,M5,0,0,0.07048906,Femur mediolateral
+Catei/pt_b07d872f0ca3089d/im_73be65075aa83633,Catei/pt_b07d872f0ca3089d,1,4,M5,0,0,0.12614970,Sold Lateral
+Catei/pt_b07d872f0ca3089d/im_c952a3f7f6cfdef2,Catei/pt_b07d872f0ca3089d,1,4,M5,0,0,0.21579534,Soldul dorsoventral
+Catei/pt_b07d872f0ca3089d/im_e7d418dfaa2c88cc,Catei/pt_b07d872f0ca3089d,1,4,M5,0,0,0.09319176,Sold Ventrodorsal
+Catei/pt_c5a708eec13a8775/im_15ab3c09db44fe4f,Catei/pt_c5a708eec13a8775,1,4,M5,0,0,0.41725370,Sold Lateral
+Catei/pt_c5a708eec13a8775/im_aba475d648166844,Catei/pt_c5a708eec13a8775,1,4,M5,0,0,0.20659274,Sold Ventrodorsal
+Catei/pt_c763d698e101277d/im_200ba2efdcedbc92,Catei/pt_c763d698e101277d,1,4,M5,0,0,0.07911335,Genunchi mediolateral
+Catei/pt_c763d698e101277d/im_48a841b9afd2d360,Catei/pt_c763d698e101277d,1,4,M5,0,0,0.49275804,Sold Ventrodorsal
+Catei/pt_c763d698e101277d/im_4bee4bba2a55d73f,Catei/pt_c763d698e101277d,1,4,M5,0,0,0.05134698,Lombara Ventrodorsal
+Catei/pt_c763d698e101277d/im_9f61ad48e9443e50,Catei/pt_c763d698e101277d,1,4,M5,0,0,0.20919721,Sold Lateral
+Catei/pt_c763d698e101277d/im_b62d16cebaf27490,Catei/pt_c763d698e101277d,1,4,M5,0,0,0.02561942,Toracica Ventrodorsal
+Catei/pt_daa35320cd295192/im_1aaccc17b9e0dad5,Catei/pt_daa35320cd295192,1,4,M5,0,0,0.08851266,Humero caudocranial
+Catei/pt_daa35320cd295192/im_1ffbe8398a59975b,Catei/pt_daa35320cd295192,1,4,M5,0,0,0.30066574,Cot mediolateral
+Catei/pt_daa35320cd295192/im_25e411c7ab30dd16,Catei/pt_daa35320cd295192,1,4,M5,0,0,0.13288747,Sold Lateral
+Catei/pt_daa35320cd295192/im_99989064926f2851,Catei/pt_daa35320cd295192,1,4,M5,0,0,0.48196006,Um?r Lateral
+Catei/pt_daa35320cd295192/im_cf17f780c77af93a,Catei/pt_daa35320cd295192,1,4,M5,0,0,0.48604584,Um?r
+Catei/pt_daa35320cd295192/im_d8cb7819e18feaab,Catei/pt_daa35320cd295192,1,4,M5,0,0,0.27247763,Sold Ventrodorsal
+Catei/pt_daa35320cd295192/im_f7addd5d5306ee7d,Catei/pt_daa35320cd295192,1,4,M5,0,0,0.41024232,Humero mediolateral
+Catei/pt_ded518427019ebbe/im_0af0d2737e26b42a,Catei/pt_ded518427019ebbe,1,4,M5,0,0,0.16329396,Art. Mediolateral Carpo
+Catei/pt_ded518427019ebbe/im_82d128328d1c58aa,Catei/pt_ded518427019ebbe,1,4,M5,0,0,0.16327411,Cubito /  Radio Craneocaudal
+Catei/pt_f58e7f89daffe1e8/im_05288b94f9457214,Catei/pt_f58e7f89daffe1e8,1,4,M5,0,0,0.03365603,Femur mediolateral
+Catei/pt_f58e7f89daffe1e8/im_09a34192cc1a622d,Catei/pt_f58e7f89daffe1e8,1,4,M5,0,0,0.01749355,Torace Ventrodorsal
+Catei/pt_f58e7f89daffe1e8/im_62b385542c423161,Catei/pt_f58e7f89daffe1e8,1,4,M5,0,0,0.23236632,Humero mediolateral
+Catei/pt_f58e7f89daffe1e8/im_6d68b54b2f62388e,Catei/pt_f58e7f89daffe1e8,1,4,M5,0,0,0.05188325,Lombara Ventrodorsal
+Catei/pt_f58e7f89daffe1e8/im_c5aae7d4b07183a3,Catei/pt_f58e7f89daffe1e8,1,4,M5,0,0,0.01420728,Torace Ventrodorsal
+Catei/pt_f74ee09fdeb7a231/im_4b6e7f704ce513ae,Catei/pt_f74ee09fdeb7a231,1,4,M5,0,0,0.42698884,Cubito /  Radio Craneocaudal
+Catei/pt_f74ee09fdeb7a231/im_9058677a4f867cdc,Catei/pt_f74ee09fdeb7a231,1,4,M5,0,0,0.09291596,Cubito / Radio Mediolateral
+Catei/pt_fda05a881e376e70/im_21616439bb66b757,Catei/pt_fda05a881e376e70,1,4,M5,0,0,0.03544258,Lombara Ventrodorsal
+Catei/pt_fda05a881e376e70/im_28aa1eb9aad72de2,Catei/pt_fda05a881e376e70,1,4,M5,0,0,0.16927323,Lombara Lateral
+Catei/pt_fda05a881e376e70/im_3bfe7a7fd1a56c2e,Catei/pt_fda05a881e376e70,1,4,M5,0,0,0.03108956,Lombara Ventrodorsal
+Catei/pt_fda05a881e376e70/im_3d56ca40c66c0d57,Catei/pt_fda05a881e376e70,1,4,M5,0,0,0.03079686,Toracica Lateral
+Catei/pt_fda05a881e376e70/im_a0ab523a36c6afd5,Catei/pt_fda05a881e376e70,1,4,M5,0,0,0.08357912,Lombara Ventrodorsal
+Catei/pt_fda05a881e376e70/im_a1edb9c90ebc80f8,Catei/pt_fda05a881e376e70,1,4,M5,0,0,0.30272725,Lombara Lateral
+Catei/pt_fda05a881e376e70/im_f9aeba03012f207e,Catei/pt_fda05a881e376e70,1,4,M5,0,0,0.06775938,Toracica Ventrodorsal
+Pisici/pt_14facef153088983/im_95e8f20104995d18,Pisici/pt_14facef153088983,1,4,M5,1,1,0.59647584,Torace Lateral
+Pisici/pt_14facef153088983/im_ccb65e1792d6c23c,Pisici/pt_14facef153088983,1,4,M5,1,1,0.93453950,Torace Lateral
+Pisici/pt_214329f246be14fa/im_3e22a2501b96f1ff,Pisici/pt_214329f246be14fa,1,4,M5,1,1,0.47890830,Genunchi mediolateral
+Pisici/pt_214329f246be14fa/im_40754c936fd392eb,Pisici/pt_214329f246be14fa,1,4,M5,1,1,0.97227275,Craniocaudal genunchi
+Pisici/pt_214329f246be14fa/im_e1cf0641145bb834,Pisici/pt_214329f246be14fa,1,4,M5,1,1,0.74747896,Genunchi mediolateral
+Pisici/pt_3965569e789ccefa/im_22a1fcf67095de6e,Pisici/pt_3965569e789ccefa,1,4,M5,1,1,0.83088315,Torace Lateral
+Pisici/pt_3965569e789ccefa/im_6ba41d7b25a813be,Pisici/pt_3965569e789ccefa,1,4,M5,1,1,0.75307858,bronchography
+Pisici/pt_3965569e789ccefa/im_78fbd9f48b275068,Pisici/pt_3965569e789ccefa,1,4,M5,1,1,0.74563408,Torace Dorsoventral
+Pisici/pt_39ed77942a42d6b0/im_d5ec53a9ad1e661b,Pisici/pt_39ed77942a42d6b0,1,4,M5,1,1,0.99339730,Torace Ventrodorsal
+Pisici/pt_39ed77942a42d6b0/im_e5311e7ecbff4f46,Pisici/pt_39ed77942a42d6b0,1,4,M5,1,1,0.93080461,Torace Dorsoventral
+Pisici/pt_3d5bc7147bbc488a/im_3df0b10c6347f8f1,Pisici/pt_3d5bc7147bbc488a,1,4,M5,1,1,0.98308843,Abdomen Ventrodorsal
+Pisici/pt_3d5bc7147bbc488a/im_41195e54dd7d4ac3,Pisici/pt_3d5bc7147bbc488a,1,4,M5,1,1,0.97261238,Abdomen Lateral Gestational
+Pisici/pt_51824a0ab0ad7759/im_be0ad86650e45aa7,Pisici/pt_51824a0ab0ad7759,1,4,M5,1,1,0.49156344,Craniul dorsoventral
+Pisici/pt_51824a0ab0ad7759/im_e3ba9cd00bc596db,Pisici/pt_51824a0ab0ad7759,1,4,M5,1,1,0.71373391,Craniul Ventrodostal
+Pisici/pt_712d3683ce161b2e/im_1e3c255109beb4ea,Pisici/pt_712d3683ce161b2e,1,4,M5,1,1,0.98431808,Abdomen Lateral
+Pisici/pt_712d3683ce161b2e/im_4b03af6c0b869e04,Pisici/pt_712d3683ce161b2e,1,4,M5,1,1,0.97145998,Abdomen Ventrodorsal
+Pisici/pt_8e12236f375fb5d3/im_04cc4444e41dbb5a,Pisici/pt_8e12236f375fb5d3,1,4,M5,1,1,0.93697524,Abdomen Ventrodorsal
+Pisici/pt_8e12236f375fb5d3/im_a9497c59a5ea8b94,Pisici/pt_8e12236f375fb5d3,1,4,M5,1,1,0.97100997,Abdomen Lateral Gestational
+Pisici/pt_92e06cbb39f8dec1/im_ccd85e5867decb4b,Pisici/pt_92e06cbb39f8dec1,1,4,M5,1,1,0.49790600,Genunchi mediolateral
+Pisici/pt_92e06cbb39f8dec1/im_e74d185d40ead0fc,Pisici/pt_92e06cbb39f8dec1,1,4,M5,1,1,0.97397733,Ventrodorsal lombar
+Pisici/pt_98777f01425671a6/im_4d77f16a159bb104,Pisici/pt_98777f01425671a6,1,4,M5,1,1,0.78294843,Femurul mediolateral
+Pisici/pt_98777f01425671a6/im_55040c6cb6e44736,Pisici/pt_98777f01425671a6,1,4,M5,1,1,0.82095522,Femurul mediolateral
+Pisici/pt_98777f01425671a6/im_5a242ea393264c51,Pisici/pt_98777f01425671a6,1,4,M5,1,1,0.83865005,Craniocaudal femur
+Pisici/pt_98777f01425671a6/im_742ba074aa6ebb8c,Pisici/pt_98777f01425671a6,1,4,M5,1,1,0.97482312,Ventrodorsal lombar
+Pisici/pt_c666e9cd7fbbaa95/im_7d7541afebd25db3,Pisici/pt_c666e9cd7fbbaa95,1,4,M5,1,1,0.70068663,Cubito / Radio Craneocaudal
+Pisici/pt_c666e9cd7fbbaa95/im_d09a6b2544754c65,Pisici/pt_c666e9cd7fbbaa95,1,4,M5,1,1,0.91577286,Cubito / Radio Mediolateral
+Pisici/pt_dad7ff410614ec92/im_2a34de7caa0d92a5,Pisici/pt_dad7ff410614ec92,1,4,M5,1,1,0.66330791,Humero mediolateral
+Pisici/pt_dad7ff410614ec92/im_398da2c4c1a6b619,Pisici/pt_dad7ff410614ec92,1,4,M5,1,1,0.80915749,Humero  caudocranial
+Pisici/pt_dad7ff410614ec92/im_5180bdffaccbb8c9,Pisici/pt_dad7ff410614ec92,1,4,M5,1,1,0.81767678,Craniul Ventrodostal
+Pisici/pt_e1e87ca159d98991/im_0d1ebf5006b42e65,Pisici/pt_e1e87ca159d98991,1,4,M5,1,1,0.76049894,Genunchi mediolateral
+Pisici/pt_e1e87ca159d98991/im_4b8e24c4d890a8a3,Pisici/pt_e1e87ca159d98991,1,4,M5,1,1,0.93180966,Ventrodorsal lombar
+Pisici/pt_e1e87ca159d98991/im_896cd44e9286acdc,Pisici/pt_e1e87ca159d98991,1,4,M5,1,1,0.96969926,Craniocaudal genunchi
+Pisici/pt_e4f9baf8736ddc79/im_54083ae89cdbce11,Pisici/pt_e4f9baf8736ddc79,1,4,M5,1,1,0.92162508,Lateralele lombare
+Pisici/pt_e4f9baf8736ddc79/im_7faa60202fb193f1,Pisici/pt_e4f9baf8736ddc79,1,4,M5,1,1,0.79719329,Ventrodorsal toracic
+Pisici/pt_e4f9baf8736ddc79/im_c43d08f5bd6d805f,Pisici/pt_e4f9baf8736ddc79,1,4,M5,1,1,0.33500424,Sold Ventrodorsal
+Pisici/pt_e88453bafbed6f60/im_07e313a47f8de6ea,Pisici/pt_e88453bafbed6f60,1,4,M5,1,1,0.97198778,Ventrodorsal toracic
+Pisici/pt_e88453bafbed6f60/im_5a80555b4548f40e,Pisici/pt_e88453bafbed6f60,1,4,M5,1,1,0.96655500,Ventrodorsal lombar
+Pisici/pt_e88453bafbed6f60/im_7845f521a8432778,Pisici/pt_e88453bafbed6f60,1,4,M5,1,1,0.85771221,Lateralele lombare
