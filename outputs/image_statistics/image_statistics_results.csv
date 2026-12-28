@@ -1,0 +1,17 @@
+scoring,model,metric,estimate,ci_low,ci_high
+planned label,A image statistics,ROC-AUC,0.8979,0.8480,0.9409
+planned label,A image statistics,accuracy,0.8324,0.7784,0.8829
+planned label,M0,ROC-AUC,0.9808,0.9567,0.9962
+planned label,M0,accuracy,0.9441,0.9171,0.9694
+planned label,M2,ROC-AUC,0.9867,0.9682,0.9980
+planned label,M2,accuracy,0.9550,0.9279,0.9784
+planned label,M0 minus A,ROC-AUC difference,0.0829,0.0476,0.1238
+planned label,M2 minus A,ROC-AUC difference,0.0888,0.0518,0.1307
+disputed animal scored as dog,A image statistics,ROC-AUC,0.9080,0.8626,0.9471
+disputed animal scored as dog,A image statistics,accuracy,0.8378,0.7838,0.8883
+disputed animal scored as dog,M0,ROC-AUC,0.9906,0.9817,0.9974
+disputed animal scored as dog,M0,accuracy,0.9495,0.9243,0.9730
+disputed animal scored as dog,M2,ROC-AUC,0.9944,0.9882,0.9987
+disputed animal scored as dog,M2,accuracy,0.9604,0.9351,0.9820
+disputed animal scored as dog,M0 minus A,ROC-AUC difference,0.0825,0.0471,0.1232
+disputed animal scored as dog,M2 minus A,ROC-AUC difference,0.0863,0.0498,0.1281
